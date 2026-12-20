@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T10:46:41.142Z",
+  "generatedAt": "2026-12-20T10:50:40.251Z",
   "generatedBy": "site/tools/build-watch-radar.py",
   "totals": {
     "categories": 5,
-    "items": 160,
+    "items": 159,
     "errors": 0
   },
   "categories": {
@@ -34,6 +34,24 @@
       ],
       "total": 36,
       "items": [
+        {
+          "source": "AgFunderNews",
+          "feedUrl": "https://www.agfundernews.com/feed",
+          "title": "Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows",
+          "link": "https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows",
+          "pubDate": "Fri, 18 Dec 2026 21:54:40 +0000",
+          "description": "Following the November acquisition, Orchard will become part of Deere's small agriculture and turf segment. The post Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows appeared first on AgFunderNews .",
+          "category": "tech",
+          "score": 90,
+          "matchedKeywords": [
+            "robotics",
+            "ai"
+          ],
+          "reason": "Signal detecte autour de robotics, ai. Actualite chaude. Angle technologie.",
+          "reason_fr": "Signal detecte autour de robotics, ai. Actualite chaude. Angle technologie.",
+          "reason_en": "Signal detected around robotics, ai. Hot item. Technology angle.",
+          "reason_nl": "Signaal gedetecteerd rond robotics, ai. Actueel signaal. Technologiehoek."
+        },
         {
           "source": "AgFunderNews",
           "feedUrl": "https://www.agfundernews.com/feed",
@@ -69,24 +87,6 @@
           "reason_fr": "Signal detecte autour de ai, ia. Actualite chaude. Angle technologie.",
           "reason_en": "Signal detected around ai, ia. Hot item. Technology angle.",
           "reason_nl": "Signaal gedetecteerd rond ai, ia. Actueel signaal. Technologiehoek."
-        },
-        {
-          "source": "Packaging Dive",
-          "feedUrl": "https://www.packagingdive.com/feeds/news/",
-          "title": "Smurfit Westrock leans on its MRFs for recovered fiber amid high OCC prices",
-          "link": "https://www.packagingdive.com/news/smurfit-westrock-marietta-mrf-fiber-occ-sourcing-recycling-mills/886025/",
-          "pubDate": "Thu, 17 Dec 2026 10:58:00 -0500",
-          "description": "Even when OCC prices are lower, the company values its MRF in Marietta, Georgia, and four others in the U.S. for reliably providing its mills with recycled feedstock. Automation upgrades have helped to reduce contamination.",
-          "category": "tech",
-          "score": 74,
-          "matchedKeywords": [
-            "automation",
-            "ia"
-          ],
-          "reason": "Signal detecte autour de automation, ia. Actualite chaude. Angle technologie.",
-          "reason_fr": "Signal detecte autour de automation, ia. Actualite chaude. Angle technologie.",
-          "reason_en": "Signal detected around automation, ia. Hot item. Technology angle.",
-          "reason_nl": "Signaal gedetecteerd rond automation, ia. Actueel signaal. Technologiehoek."
         },
         {
           "source": "AgFunderNews",
@@ -214,23 +214,6 @@
         {
           "source": "AgFunderNews",
           "feedUrl": "https://www.agfundernews.com/feed",
-          "title": "AgriFood Signals: Planet A closes $214m second fund, gas fermentation gets $80m boost",
-          "link": "https://agfundernews.com/agrifood-signals-planet-a-closes-214m-second-fund-gas-fermentation-gets-80m-boost",
-          "pubDate": "Thu, 17 Dec 2026 20:15:04 +0000",
-          "description": "Plus: Dubai's new Gigafarm The post AgriFood Signals: Planet A closes $214m second fund, gas fermentation gets $80m boost appeared first on AgFunderNews .",
-          "category": "tech",
-          "score": 69,
-          "matchedKeywords": [
-            "ai"
-          ],
-          "reason": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
-          "reason_fr": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
-          "reason_en": "Signal detected around ai. Hot item. Technology angle.",
-          "reason_nl": "Signaal gedetecteerd rond ai. Actueel signaal. Technologiehoek."
-        },
-        {
-          "source": "AgFunderNews",
-          "feedUrl": "https://www.agfundernews.com/feed",
           "title": "Beyond Meat founder Ethan Brown exits CEO role, company cuts 7% of workforce",
           "link": "https://agfundernews.com/beyond-meat-founder-ethan-brown-exits-ceo-role-company-cuts-7-of-workforce",
           "pubDate": "Fri, 18 Dec 2026 16:17:23 +0000",
@@ -348,6 +331,24 @@
           "reason_fr": "Signal detecte autour de ai, ia. Actualite chaude. Angle technologie.",
           "reason_en": "Signal detected around ai, ia. Hot item. Technology angle.",
           "reason_nl": "Signaal gedetecteerd rond ai, ia. Actueel signaal. Technologiehoek."
+        },
+        {
+          "source": "Packaging Dive",
+          "feedUrl": "https://www.packagingdive.com/feeds/news/",
+          "title": "Smurfit Westrock leans on its MRFs for recovered fiber amid high OCC prices",
+          "link": "https://www.packagingdive.com/news/smurfit-westrock-marietta-mrf-fiber-occ-sourcing-recycling-mills/886025/",
+          "pubDate": "Thu, 17 Dec 2026 10:58:00 -0500",
+          "description": "Even when OCC prices are lower, the company values its MRF in Marietta, Georgia, and four others in the U.S. for reliably providing its mills with recycled feedstock. Automation upgrades have helped to reduce contamination.",
+          "category": "tech",
+          "score": 68,
+          "matchedKeywords": [
+            "automation",
+            "ia"
+          ],
+          "reason": "Signal detecte autour de automation, ia. Actualite chaude. Angle technologie.",
+          "reason_fr": "Signal detecte autour de automation, ia. Actualite chaude. Angle technologie.",
+          "reason_en": "Signal detected around automation, ia. Hot item. Technology angle.",
+          "reason_nl": "Signaal gedetecteerd rond automation, ia. Actueel signaal. Technologiehoek."
         },
         {
           "source": "AgFunderNews",
@@ -573,6 +574,57 @@
           "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Technologiehoek."
         },
         {
+          "source": "Google News - technologies agroalimentaires",
+          "feedUrl": "https://news.google.com/rss/search?q=%28%22technologie+agroalimentaire%22+OR+%22transformation+alimentaire%22+OR+%22fermentation+de+precision%22+OR+%22ingredients+innovants%22%29&hl=fr&gl=FR&ceid=FR:fr",
+          "title": "Nettoyeur(se) d'équipement de transformation alimentaire - Baron Mag",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcDVLMDBlWlNJOTU5czN6UzY2b3NWR3B1RVB0aEl4THdCd3J3Zy0tLWVOV0haQ1hIaXdWZFM4TE53QUhGRUNuamp5eE1DSEI1N1NKY1R4RDh5R0JrQThISmhpZE5JeU92VGNDZ2JtbExrX1R0ZWtnV0ZfNEtWMHJrMzhXekgyTWh6SGRLYmpzTDY?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 10:46:29 GMT",
+          "description": "Nettoyeur(se) d'équipement de transformation alimentaire Baron Mag",
+          "category": "tech",
+          "score": 64,
+          "matchedKeywords": [
+            "ai"
+          ],
+          "reason": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
+          "reason_fr": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
+          "reason_en": "Signal detected around ai. Hot item. Technology angle.",
+          "reason_nl": "Signaal gedetecteerd rond ai. Actueel signaal. Technologiehoek."
+        },
+        {
+          "source": "Google News - technologies agroalimentaires",
+          "feedUrl": "https://news.google.com/rss/search?q=%28%22technologie+agroalimentaire%22+OR+%22transformation+alimentaire%22+OR+%22fermentation+de+precision%22+OR+%22ingredients+innovants%22%29&hl=fr&gl=FR&ceid=FR:fr",
+          "title": "Marché des épaississants : la transformation alimentaire et les formulations performantes soutiendront la croissance d’ici 2035 - Actualités et statistiques - IndexBox",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOUdNY3NjaVB3VnBrTXpkc3lNUzVaRnVUSlJXZVFxR0lKNmlZYmhFWU9TYWZ3Z2w3cFJSeFRWSGhOcm4xaXg0VVZ4Z0tDck05QXFuTlVCVjdfMVpZN1BiU0lMMXVoV01IWXJmaDFaNTRTTVF6YXRJVDNPU3gyNmhkcDkya0IxbzVsdjRtU0hlZXlrbkpQQTUyS2I4aWZYTldDem5KT1hrOFVBMXczQnpnd1pvZ1JqS2ZCRjFJbUloQUxkRENxQ1JMejhMdlFoa2xrUlQ2UFR5ams2anVt?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 02:11:19 GMT",
+          "description": "Marché des épaississants : la transformation alimentaire et les formulations performantes soutiendront la croissance d’ici 2035 - Actualités et statistiques IndexBox",
+          "category": "tech",
+          "score": 64,
+          "matchedKeywords": [
+            "ai"
+          ],
+          "reason": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
+          "reason_fr": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
+          "reason_en": "Signal detected around ai. Hot item. Technology angle.",
+          "reason_nl": "Signaal gedetecteerd rond ai. Actueel signaal. Technologiehoek."
+        },
+        {
+          "source": "AgFunderNews",
+          "feedUrl": "https://www.agfundernews.com/feed",
+          "title": "AgriFood Signals: Planet A closes $214m second fund, gas fermentation gets $80m boost",
+          "link": "https://agfundernews.com/agrifood-signals-planet-a-closes-214m-second-fund-gas-fermentation-gets-80m-boost",
+          "pubDate": "Thu, 17 Dec 2026 20:15:04 +0000",
+          "description": "Plus: Dubai's new Gigafarm The post AgriFood Signals: Planet A closes $214m second fund, gas fermentation gets $80m boost appeared first on AgFunderNews .",
+          "category": "tech",
+          "score": 63,
+          "matchedKeywords": [
+            "ai"
+          ],
+          "reason": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
+          "reason_fr": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
+          "reason_en": "Signal detected around ai. Hot item. Technology angle.",
+          "reason_nl": "Signaal gedetecteerd rond ai. Actueel signaal. Technologiehoek."
+        },
+        {
           "source": "AgFunderNews",
           "feedUrl": "https://www.agfundernews.com/feed",
           "title": "Exclusive: ENOUGH Food weighs future of mycoprotein plant as production challenges force rethink",
@@ -606,58 +658,6 @@
           "reason_fr": "Signal detecte autour de ai. A suivre dans la duree. Angle technologie.",
           "reason_en": "Signal detected around ai. Worth tracking over time. Technology angle.",
           "reason_nl": "Signaal gedetecteerd rond ai. Op te volgen in de tijd. Technologiehoek."
-        },
-        {
-          "source": "AgFunderNews",
-          "feedUrl": "https://www.agfundernews.com/feed",
-          "title": "🎥 What makes external innovation partnerships work? In conversation with Cargill",
-          "link": "https://agfundernews.com/%f0%9f%8e%a5-what-makes-external-innovation-partnerships-work-in-conversation-with-cargill",
-          "pubDate": "Fri, 27 Nov 2026 09:08:19 +0000",
-          "description": "We caught up with Mustafa Safa Özen, global external innovation at Cargill, to discuss technology scouting, avoiding “pilot purgatory,” and how AI is accelerating the innovation process. The post 🎥 What makes external innovation partnerships work? In conversation with Cargill appeared first on AgFunderNews .",
-          "category": "tech",
-          "score": 60,
-          "matchedKeywords": [
-            "ai",
-            "technology"
-          ],
-          "reason": "Signal detecte autour de ai, technology. A suivre dans la duree. Angle technologie.",
-          "reason_fr": "Signal detecte autour de ai, technology. A suivre dans la duree. Angle technologie.",
-          "reason_en": "Signal detected around ai, technology. Worth tracking over time. Technology angle.",
-          "reason_nl": "Signaal gedetecteerd rond ai, technology. Op te volgen in de tijd. Technologiehoek."
-        },
-        {
-          "source": "Packaging Dive",
-          "feedUrl": "https://www.packagingdive.com/feeds/news/",
-          "title": "How non-food CPGs are reworking supply chains to absorb rising costs",
-          "link": "https://www.packagingdive.com/news/how-non-food-cpgs-are-reworking-supply-chains-to-absorb-rising-costs/877074/",
-          "pubDate": "Fri, 11 Dec 2026 10:22:00 -0500",
-          "description": "Companies such as Procter & Gamble and Estée Lauder are protecting margins with closer supplier ties, simpler packaging and fixed-price freight.",
-          "category": "tech",
-          "score": 60,
-          "matchedKeywords": [
-            "ai"
-          ],
-          "reason": "Signal detecte autour de ai. A suivre dans la duree. Angle technologie.",
-          "reason_fr": "Signal detecte autour de ai. A suivre dans la duree. Angle technologie.",
-          "reason_en": "Signal detected around ai. Worth tracking over time. Technology angle.",
-          "reason_nl": "Signaal gedetecteerd rond ai. Op te volgen in de tijd. Technologiehoek."
-        },
-        {
-          "source": "AgFunderNews",
-          "feedUrl": "https://www.agfundernews.com/feed",
-          "title": "Guest article: Why innovation in soil health won’t scale until farmers can see fast, reliable financial returns",
-          "link": "https://agfundernews.com/guest-article-why-innovation-in-soil-health-wont-scale-until-farmers-can-see-fast-reliable-financial-returns",
-          "pubDate": "Fri, 04 Dec 2026 11:00:21 +0000",
-          "description": "\"The sooner we can translate the latest advances in soil science into increased farm profitability, the sooner we can accelerate adoption of practices that help preserve soils for future generations,\" says Charles Smith at IMIO. The post Guest article: Why innovation in soil health won’t scale until farmers can see fast, reliable financial returns appeared first on AgFunderNews .",
-          "category": "tech",
-          "score": 60,
-          "matchedKeywords": [
-            "ia"
-          ],
-          "reason": "Signal detecte autour de ia. A suivre dans la duree. Angle technologie.",
-          "reason_fr": "Signal detecte autour de ia. A suivre dans la duree. Angle technologie.",
-          "reason_en": "Signal detected around ia. Worth tracking over time. Technology angle.",
-          "reason_nl": "Signaal gedetecteerd rond ia. Op te volgen in de tijd. Technologiehoek."
         }
       ]
     },
@@ -686,7 +686,7 @@
           "url": "https://news.google.com/rss/search?q=%28%22nouveau+gout%22+OR+%22tendance+gout%22+OR+%22arome+tendance%22+OR+%22melange+saveurs%22%29+alimentaire&hl=fr&gl=FR&ceid=FR:fr"
         }
       ],
-      "total": 16,
+      "total": 15,
       "items": [
         {
           "source": "Food Dive",
@@ -712,51 +712,6 @@
           "link": "https://www.fooddive.com/news/Kraft-heinz-innovation-snacking-workers-hiring-jell-o-frozen/877241/",
           "pubDate": "Thu, 17 Dec 2026 07:45:00 -0500",
           "description": "The food giant will have filled more than 400 positions as it looks to return to “the right level of investment behind the organization,” according to its North American president.",
-          "category": "trends",
-          "score": 70,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle tendances sensorielles.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle tendances sensorielles.",
-          "reason_en": "Recent signal found in specialist sources. Hot item. Sensory trend angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Sensorische trendhoek."
-        },
-        {
-          "source": "Food Dive",
-          "feedUrl": "https://www.fooddive.com/feeds/news/",
-          "title": "Darling abandons collagen business spinout",
-          "link": "https://www.fooddive.com/news/Darling-ends-tessenderlo-collagen-spinout-ingredients/886187/",
-          "pubDate": "Thu, 17 Dec 2026 12:23:00 -0500",
-          "description": "The company scrapped a joint venture with Tessenderlo Group after regulatory conditions “made it impossible to execute on terms that made financial sense.”",
-          "category": "trends",
-          "score": 64,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle tendances sensorielles.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle tendances sensorielles.",
-          "reason_en": "Recent signal found in specialist sources. Hot item. Sensory trend angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Sensorische trendhoek."
-        },
-        {
-          "source": "Food Dive",
-          "feedUrl": "https://www.fooddive.com/feeds/news/",
-          "title": "Coca-Cola’s Simply debuts immune-boosting juices",
-          "link": "https://www.fooddive.com/news/simply-coca-cola-immune-support-functional-juice/886147/",
-          "pubDate": "Thu, 17 Dec 2026 09:31:00 -0500",
-          "description": "Simply Immune aims to help position the brand as more “benefit-led,” according to an executive, as consumers increasingly seek out functional beverages.",
-          "category": "trends",
-          "score": 64,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle tendances sensorielles.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle tendances sensorielles.",
-          "reason_en": "Recent signal found in specialist sources. Hot item. Sensory trend angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Sensorische trendhoek."
-        },
-        {
-          "source": "Food Dive",
-          "feedUrl": "https://www.fooddive.com/feeds/news/",
-          "title": "Suja Life majority shareholder weighs takeover bid",
-          "link": "https://www.fooddive.com/news/suja-life-paine-schwartz-partners-weigh-go-private-deal/886144/",
-          "pubDate": "Thu, 17 Dec 2026 09:17:00 -0500",
-          "description": "Paine Schwartz Partners is encouraging the board to consider strategic transactions months after the Slice Soda maker went public.",
           "category": "trends",
           "score": 64,
           "matchedKeywords": [],
@@ -841,6 +796,51 @@
           "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Sensorische trendhoek."
         },
         {
+          "source": "Food Dive",
+          "feedUrl": "https://www.fooddive.com/feeds/news/",
+          "title": "Darling abandons collagen business spinout",
+          "link": "https://www.fooddive.com/news/Darling-ends-tessenderlo-collagen-spinout-ingredients/886187/",
+          "pubDate": "Thu, 17 Dec 2026 12:23:00 -0500",
+          "description": "The company scrapped a joint venture with Tessenderlo Group after regulatory conditions “made it impossible to execute on terms that made financial sense.”",
+          "category": "trends",
+          "score": 58,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle tendances sensorielles.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle tendances sensorielles.",
+          "reason_en": "Recent signal found in specialist sources. Hot item. Sensory trend angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Sensorische trendhoek."
+        },
+        {
+          "source": "Food Dive",
+          "feedUrl": "https://www.fooddive.com/feeds/news/",
+          "title": "Coca-Cola’s Simply debuts immune-boosting juices",
+          "link": "https://www.fooddive.com/news/simply-coca-cola-immune-support-functional-juice/886147/",
+          "pubDate": "Thu, 17 Dec 2026 09:31:00 -0500",
+          "description": "Simply Immune aims to help position the brand as more “benefit-led,” according to an executive, as consumers increasingly seek out functional beverages.",
+          "category": "trends",
+          "score": 58,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle tendances sensorielles.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle tendances sensorielles.",
+          "reason_en": "Recent signal found in specialist sources. Hot item. Sensory trend angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Sensorische trendhoek."
+        },
+        {
+          "source": "Food Dive",
+          "feedUrl": "https://www.fooddive.com/feeds/news/",
+          "title": "Suja Life majority shareholder weighs takeover bid",
+          "link": "https://www.fooddive.com/news/suja-life-paine-schwartz-partners-weigh-go-private-deal/886144/",
+          "pubDate": "Thu, 17 Dec 2026 09:17:00 -0500",
+          "description": "Paine Schwartz Partners is encouraging the board to consider strategic transactions months after the Slice Soda maker went public.",
+          "category": "trends",
+          "score": 58,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle tendances sensorielles.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle tendances sensorielles.",
+          "reason_en": "Recent signal found in specialist sources. Hot item. Sensory trend angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Sensorische trendhoek."
+        },
+        {
           "source": "Google News - gouts odeurs melanges",
           "feedUrl": "https://news.google.com/rss/search?q=%28%22nouveau+gout%22+OR+%22tendance+gout%22+OR+%22arome+tendance%22+OR+%22melange+saveurs%22%29+alimentaire&hl=fr&gl=FR&ceid=FR:fr",
           "title": "La Boucherie du 49e : un nouveau gout local souligne son premier mois à Chibougamau - La Sentinelle - Actualité locale à Chibougamau",
@@ -896,21 +896,6 @@
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ3QwYVdIY1o0RUQwcGxJVlNnS0pRczIyQUZ0TnhiYlM5N2lwbElFTFd0UE5pLXdsSTlvNTdHVE1XdTJvOFlZMWtJbmVXbi1GeDZKUUkyaVRaWmNzb3VTUjJJbTMxcHQwckkxZXpPdFJrcmdLeEk0RmctSFFUdjVaY0E4U09MazhuTFZzN09mbw?oc=5",
           "pubDate": "Sat, 18 Apr 2026 07:00:00 GMT",
           "description": "Nutella lance officiellement une nouvelle saveur… au beurre de cacahuète Hypebeast",
-          "category": "trends",
-          "score": 36,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. A suivre dans la duree. Angle tendances sensorielles.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. A suivre dans la duree. Angle tendances sensorielles.",
-          "reason_en": "Recent signal found in specialist sources. Worth tracking over time. Sensory trend angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Op te volgen in de tijd. Sensorische trendhoek."
-        },
-        {
-          "source": "Google News - gouts odeurs melanges",
-          "feedUrl": "https://news.google.com/rss/search?q=%28%22nouveau+gout%22+OR+%22tendance+gout%22+OR+%22arome+tendance%22+OR+%22melange+saveurs%22%29+alimentaire&hl=fr&gl=FR&ceid=FR:fr",
-          "title": "Des scientifiques ont identifié un nouveau goût: celui spécifique aux féculents - Le HuffPost",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ001SFFUT250UHdKdXk4S0ZtSzlzd2Y1LTM5UHlIZGxYMHBGWHhUajFMQ3FuTGFJSnpSWmx6QXdOenlOMWNWRzFsdHpYUjl0aFd4MllQZGJBdE5tWlBJVHdJTGgxUVdrY0xxM3RIQk5HRllDMUtONnB0bjV2bm5jQ1Y5M2dDNlZBM2gwVWgxY0lIWnFyZm9aSThRdnp1eWNhNTFDMi1GZ0g2RVJHaXhnR0NpT2tuSVVRUGZ0M2JNQUpGOVJMRllPTDNxYnk?oc=5",
-          "pubDate": "Mon, 05 Sep 2016 07:00:00 GMT",
-          "description": "Des scientifiques ont identifié un nouveau goût: celui spécifique aux féculents Le HuffPost",
           "category": "trends",
           "score": 36,
           "matchedKeywords": [],
@@ -980,23 +965,6 @@
         {
           "source": "Food Safety - Regulatory",
           "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
-          "title": "EU Sets First Maximum Limits for Mineral Oil Aromatic Hydrocarbons in Food",
-          "link": "https://www.food-safety.com/articles/12116-eu-sets-first-maximum-limits-for-mineral-oil-aromatic-hydrocarbons-in-food",
-          "pubDate": "Thu, 17 Dec 2026 09:23:00 -0500",
-          "description": "The regulation follows a risk assessment that raised potential genotoxicity and carcinogenicity concerns with mineral oil hydrocarbons, a class of petroleum-derived chemical contaminants, in food. Maximum limits apply to a wide range of foodstuffs beginning January 1, 2027.",
-          "category": "aroma",
-          "score": 75,
-          "matchedKeywords": [
-            "regulation"
-          ],
-          "reason": "Signal detecte autour de regulation. Actualite chaude. Angle regulation aromatique.",
-          "reason_fr": "Signal detecte autour de regulation. Actualite chaude. Angle regulation aromatique.",
-          "reason_en": "Signal detected around regulation. Hot item. Flavour regulation angle.",
-          "reason_nl": "Signaal gedetecteerd rond regulation. Actueel signaal. Aromareguleringhoek."
-        },
-        {
-          "source": "Food Safety - Regulatory",
-          "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
           "title": "Applications Open for NEHA/FDA 2027–2028 Retail Food Safety Grant Program",
           "link": "https://www.food-safety.com/articles/12102-applications-open-for-neha-fda-20272028-retail-food-safety-grant-program",
           "pubDate": "Tue, 15 Dec 2026 12:02:29 -0500",
@@ -1010,6 +978,23 @@
           "reason_fr": "Signal detecte autour de fda. Actualite chaude. Angle regulation aromatique.",
           "reason_en": "Signal detected around fda. Hot item. Flavour regulation angle.",
           "reason_nl": "Signaal gedetecteerd rond fda. Actueel signaal. Aromareguleringhoek."
+        },
+        {
+          "source": "Food Safety - Regulatory",
+          "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
+          "title": "EU Sets First Maximum Limits for Mineral Oil Aromatic Hydrocarbons in Food",
+          "link": "https://www.food-safety.com/articles/12116-eu-sets-first-maximum-limits-for-mineral-oil-aromatic-hydrocarbons-in-food",
+          "pubDate": "Thu, 17 Dec 2026 09:23:00 -0500",
+          "description": "The regulation follows a risk assessment that raised potential genotoxicity and carcinogenicity concerns with mineral oil hydrocarbons, a class of petroleum-derived chemical contaminants, in food. Maximum limits apply to a wide range of foodstuffs beginning January 1, 2027.",
+          "category": "aroma",
+          "score": 69,
+          "matchedKeywords": [
+            "regulation"
+          ],
+          "reason": "Signal detecte autour de regulation. Actualite chaude. Angle regulation aromatique.",
+          "reason_fr": "Signal detecte autour de regulation. Actualite chaude. Angle regulation aromatique.",
+          "reason_en": "Signal detected around regulation. Hot item. Flavour regulation angle.",
+          "reason_nl": "Signaal gedetecteerd rond regulation. Actueel signaal. Aromareguleringhoek."
         },
         {
           "source": "Food Safety - Regulatory",
@@ -1084,40 +1069,10 @@
         {
           "source": "Food Safety - Regulatory",
           "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
-          "title": "Researchers Investigate Food Safety Risks of Animal-Based Soil Amendments in Leafy Greens Production",
-          "link": "https://www.food-safety.com/articles/12117-researchers-investigate-food-safety-risks-of-animal-based-soil-amendments-in-leafy-greens-production",
-          "pubDate": "Thu, 17 Dec 2026 12:37:26 -0500",
-          "description": "A Center for Produce Safety-funded project is investigating how the use, storage, and application of biological soil amendments of animal origin (BSAAO) may influence foodborne pathogen contamination risks in leafy greens production.",
-          "category": "aroma",
-          "score": 64,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle regulation aromatique.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle regulation aromatique.",
-          "reason_en": "Recent signal found in specialist sources. Hot item. Flavour regulation angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Aromareguleringhoek."
-        },
-        {
-          "source": "Food Safety - Regulatory",
-          "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
           "title": "U.S. Congress Passes First Farm Bill in Eight Years",
           "link": "https://www.food-safety.com/articles/12128-us-congress-passes-first-farm-bill-in-eight-years",
           "pubDate": "Fri, 18 Dec 2026 12:08:48 -0500",
           "description": "While groups representing growers and the agricultural industry expressed their appreciation for the long-overdue passage of the Farm Bill, environmental protection organizations shared disappointment with the act’s provisions on EPA pesticide registration.",
-          "category": "aroma",
-          "score": 64,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle regulation aromatique.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle regulation aromatique.",
-          "reason_en": "Recent signal found in specialist sources. Hot item. Flavour regulation angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Aromareguleringhoek."
-        },
-        {
-          "source": "Food Safety - Regulatory",
-          "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
-          "title": "DOJ Charges Three People for Selling Deadly 'Diamond Shruumz' Mushroom Chocolates, Candies",
-          "link": "https://www.food-safety.com/articles/12126-doj-charges-three-people-for-selling-deadly-diamond-shruumz-mushroom-chocolates-candies",
-          "pubDate": "Fri, 18 Dec 2026 05:00:00 -0500",
-          "description": "The defendants are charged with introducing adulterated and misbranded food into interstate commerce, among other charges. A total of 180 known people fell ill after eating the products in 2024, resulting in 73 hospitalizations and two deaths.",
           "category": "aroma",
           "score": 64,
           "matchedKeywords": [],
@@ -1223,10 +1178,40 @@
         {
           "source": "Food Safety - Regulatory",
           "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
+          "title": "Researchers Investigate Food Safety Risks of Animal-Based Soil Amendments in Leafy Greens Production",
+          "link": "https://www.food-safety.com/articles/12117-researchers-investigate-food-safety-risks-of-animal-based-soil-amendments-in-leafy-greens-production",
+          "pubDate": "Thu, 17 Dec 2026 12:37:26 -0500",
+          "description": "A Center for Produce Safety-funded project is investigating how the use, storage, and application of biological soil amendments of animal origin (BSAAO) may influence foodborne pathogen contamination risks in leafy greens production.",
+          "category": "aroma",
+          "score": 58,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle regulation aromatique.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle regulation aromatique.",
+          "reason_en": "Recent signal found in specialist sources. Hot item. Flavour regulation angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Aromareguleringhoek."
+        },
+        {
+          "source": "Food Safety - Regulatory",
+          "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
           "title": "Inspection Records Reveal Sanitation Violations at Taylor Farms Mexico Facility Behind Lettuce Cyclospora Outbreak",
           "link": "https://www.food-safety.com/articles/12098-inspection-records-reveal-sanitation-violations-at-taylor-farms-mexico-facility-behind-lettuce-cyclospora-outbreak",
           "pubDate": "Mon, 14 Dec 2026 10:53:31 -0500",
           "description": "Several “major” sanitation violations were observed at the Taylor Farms de Mexico processing facility linked to this summer’s historically large cyclosporiasis outbreak, inspection records obtained and analyzed by The Washington Post.",
+          "category": "aroma",
+          "score": 58,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle regulation aromatique.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle regulation aromatique.",
+          "reason_en": "Recent signal found in specialist sources. Hot item. Flavour regulation angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Aromareguleringhoek."
+        },
+        {
+          "source": "Food Safety - Regulatory",
+          "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
+          "title": "DOJ Charges Three People for Selling Deadly 'Diamond Shruumz' Mushroom Chocolates, Candies",
+          "link": "https://www.food-safety.com/articles/12126-doj-charges-three-people-for-selling-deadly-diamond-shruumz-mushroom-chocolates-candies",
+          "pubDate": "Fri, 18 Dec 2026 05:00:00 -0500",
+          "description": "The defendants are charged with introducing adulterated and misbranded food into interstate commerce, among other charges. A total of 180 known people fell ill after eating the products in 2024, resulting in 73 hospitalizations and two deaths.",
           "category": "aroma",
           "score": 58,
           "matchedKeywords": [],
@@ -1606,21 +1591,6 @@
           "reason_nl": "Signaal gedetecteerd rond ingredient, ingredients, nutrition. Op te volgen in de tijd. Ingredientenhoek."
         },
         {
-          "source": "Food Dive",
-          "feedUrl": "https://www.fooddive.com/feeds/news/",
-          "title": "Kraft Heinz accelerates hiring as Jell-O maker ramps up innovation goals",
-          "link": "https://www.fooddive.com/news/Kraft-heinz-innovation-snacking-workers-hiring-jell-o-frozen/877241/",
-          "pubDate": "Thu, 17 Dec 2026 07:45:00 -0500",
-          "description": "The food giant will have filled more than 400 positions as it looks to return to “the right level of investment behind the organization,” according to its North American president.",
-          "category": "ingredients",
-          "score": 70,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle ingredients.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle ingredients.",
-          "reason_en": "Recent signal found in specialist sources. Hot item. Ingredients angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Ingredientenhoek."
-        },
-        {
           "source": "Food Business News - Ingredients",
           "feedUrl": "https://www.foodbusinessnews.net/rss/topic/335-ingredients",
           "title": "Slideshow: Trending flavors, co-branded menu items driving innovation",
@@ -1668,60 +1638,12 @@
           "reason_nl": "Signaal gedetecteerd rond supplier. Actueel signaal. Ingredientenhoek."
         },
         {
-          "source": "Google News - ingredient development",
-          "feedUrl": "https://news.google.com/rss/search?q=%28%22food+ingredients%22+OR+%22ingredient+innovation%22+OR+%22novel+food+ingredient%22+OR+%22alternative+protein+ingredients%22%29&hl=fr&gl=FR&ceid=FR:fr",
-          "title": "Palm Global Technologies Ltd a annulé l’acquisition d’Above Food Ingredients Inc. (NasdaqGM : ABVE) dans le cadre d’une opération de fusion inversée. - Zonebourse Suisse",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVHAwZlhzOUVKRk05c3ZsYk54S0hkaVFrMUh0RGQyWm9NVWlseUY0YTlMT2Qta0QtMndjYlVad3VRYndNMFVuQ2k4TmxLOFZlRDdocTVTaWNUdVYzenZiSFFEVFR3MVVONU4xd2JlSFZsQUswbUN4ZmxieXZkTjZmem9vU0d1MlAwaFdGWVM4NjZuelF0d0lzd3VaWXdlam5XSFNzQlQ2bFRTTFc1TnNIck9zLUpWX0tuOXZqSHZvZFdkX3dfbE9ZdnN3STlKeDBobFhSaTUydkN3eEJBUzUtY19Qc1d6THVGUXc?oc=5",
-          "pubDate": "Fri, 20 Nov 2026 08:00:00 GMT",
-          "description": "Palm Global Technologies Ltd a annulé l’acquisition d’Above Food Ingredients Inc. (NasdaqGM : ABVE) dans le cadre d’une opération de fusion inversée. Zonebourse Suisse",
-          "category": "ingredients",
-          "score": 66,
-          "matchedKeywords": [
-            "ingredient",
-            "ingredients"
-          ],
-          "reason": "Signal detecte autour de ingredient, ingredients. A suivre dans la duree. Angle ingredients.",
-          "reason_fr": "Signal detecte autour de ingredient, ingredients. A suivre dans la duree. Angle ingredients.",
-          "reason_en": "Signal detected around ingredient, ingredients. Worth tracking over time. Ingredients angle.",
-          "reason_nl": "Signaal gedetecteerd rond ingredient, ingredients. Op te volgen in de tijd. Ingredientenhoek."
-        },
-        {
           "source": "Food Dive",
           "feedUrl": "https://www.fooddive.com/feeds/news/",
-          "title": "Darling abandons collagen business spinout",
-          "link": "https://www.fooddive.com/news/Darling-ends-tessenderlo-collagen-spinout-ingredients/886187/",
-          "pubDate": "Thu, 17 Dec 2026 12:23:00 -0500",
-          "description": "The company scrapped a joint venture with Tessenderlo Group after regulatory conditions “made it impossible to execute on terms that made financial sense.”",
-          "category": "ingredients",
-          "score": 64,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle ingredients.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle ingredients.",
-          "reason_en": "Recent signal found in specialist sources. Hot item. Ingredients angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Ingredientenhoek."
-        },
-        {
-          "source": "Food Dive",
-          "feedUrl": "https://www.fooddive.com/feeds/news/",
-          "title": "Coca-Cola’s Simply debuts immune-boosting juices",
-          "link": "https://www.fooddive.com/news/simply-coca-cola-immune-support-functional-juice/886147/",
-          "pubDate": "Thu, 17 Dec 2026 09:31:00 -0500",
-          "description": "Simply Immune aims to help position the brand as more “benefit-led,” according to an executive, as consumers increasingly seek out functional beverages.",
-          "category": "ingredients",
-          "score": 64,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle ingredients.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle ingredients.",
-          "reason_en": "Recent signal found in specialist sources. Hot item. Ingredients angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Ingredientenhoek."
-        },
-        {
-          "source": "Food Dive",
-          "feedUrl": "https://www.fooddive.com/feeds/news/",
-          "title": "Suja Life majority shareholder weighs takeover bid",
-          "link": "https://www.fooddive.com/news/suja-life-paine-schwartz-partners-weigh-go-private-deal/886144/",
-          "pubDate": "Thu, 17 Dec 2026 09:17:00 -0500",
-          "description": "Paine Schwartz Partners is encouraging the board to consider strategic transactions months after the Slice Soda maker went public.",
+          "title": "Kraft Heinz accelerates hiring as Jell-O maker ramps up innovation goals",
+          "link": "https://www.fooddive.com/news/Kraft-heinz-innovation-snacking-workers-hiring-jell-o-frozen/877241/",
+          "pubDate": "Thu, 17 Dec 2026 07:45:00 -0500",
+          "description": "The food giant will have filled more than 400 positions as it looks to return to “the right level of investment behind the organization,” according to its North American president.",
           "category": "ingredients",
           "score": 64,
           "matchedKeywords": [],
@@ -1782,6 +1704,24 @@
           "reason_nl": "Signaal gedetecteerd rond ingredient, ingredients. Op te volgen in de tijd. Ingredientenhoek."
         },
         {
+          "source": "Google News - ingredient development",
+          "feedUrl": "https://news.google.com/rss/search?q=%28%22food+ingredients%22+OR+%22ingredient+innovation%22+OR+%22novel+food+ingredient%22+OR+%22alternative+protein+ingredients%22%29&hl=fr&gl=FR&ceid=FR:fr",
+          "title": "Palm Global Technologies Ltd a annulé l’acquisition d’Above Food Ingredients Inc. (NasdaqGM : ABVE) dans le cadre d’une opération de fusion inversée. - Zonebourse Suisse",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVHAwZlhzOUVKRk05c3ZsYk54S0hkaVFrMUh0RGQyWm9NVWlseUY0YTlMT2Qta0QtMndjYlVad3VRYndNMFVuQ2k4TmxLOFZlRDdocTVTaWNUdVYzenZiSFFEVFR3MVVONU4xd2JlSFZsQUswbUN4ZmxieXZkTjZmem9vU0d1MlAwaFdGWVM4NjZuelF0d0lzd3VaWXdlam5XSFNzQlQ2bFRTTFc1TnNIck9zLUpWX0tuOXZqSHZvZFdkX3dfbE9ZdnN3STlKeDBobFhSaTUydkN3eEJBUzUtY19Qc1d6THVGUXc?oc=5",
+          "pubDate": "Fri, 20 Nov 2026 08:00:00 GMT",
+          "description": "Palm Global Technologies Ltd a annulé l’acquisition d’Above Food Ingredients Inc. (NasdaqGM : ABVE) dans le cadre d’une opération de fusion inversée. Zonebourse Suisse",
+          "category": "ingredients",
+          "score": 62,
+          "matchedKeywords": [
+            "ingredient",
+            "ingredients"
+          ],
+          "reason": "Signal detecte autour de ingredient, ingredients. A suivre dans la duree. Angle ingredients.",
+          "reason_fr": "Signal detecte autour de ingredient, ingredients. A suivre dans la duree. Angle ingredients.",
+          "reason_en": "Signal detected around ingredient, ingredients. Worth tracking over time. Ingredients angle.",
+          "reason_nl": "Signaal gedetecteerd rond ingredient, ingredients. Op te volgen in de tijd. Ingredientenhoek."
+        },
+        {
           "source": "Food Dive",
           "feedUrl": "https://www.fooddive.com/feeds/news/",
           "title": "General Mills names new CMO as lines between culture, commerce blur",
@@ -1818,6 +1758,51 @@
           "link": "https://www.fooddive.com/news/Del-monte-closures-jobs-input-costs-bananas-costa-rica/886015/",
           "pubDate": "Wed, 16 Dec 2026 09:26:22 -0500",
           "description": "The fresh produce company is closing 11 farms in Costa Rica, as production expenses far exceed grocery store prices for the fruit.",
+          "category": "ingredients",
+          "score": 58,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle ingredients.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle ingredients.",
+          "reason_en": "Recent signal found in specialist sources. Hot item. Ingredients angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Ingredientenhoek."
+        },
+        {
+          "source": "Food Dive",
+          "feedUrl": "https://www.fooddive.com/feeds/news/",
+          "title": "Darling abandons collagen business spinout",
+          "link": "https://www.fooddive.com/news/Darling-ends-tessenderlo-collagen-spinout-ingredients/886187/",
+          "pubDate": "Thu, 17 Dec 2026 12:23:00 -0500",
+          "description": "The company scrapped a joint venture with Tessenderlo Group after regulatory conditions “made it impossible to execute on terms that made financial sense.”",
+          "category": "ingredients",
+          "score": 58,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle ingredients.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle ingredients.",
+          "reason_en": "Recent signal found in specialist sources. Hot item. Ingredients angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Ingredientenhoek."
+        },
+        {
+          "source": "Food Dive",
+          "feedUrl": "https://www.fooddive.com/feeds/news/",
+          "title": "Coca-Cola’s Simply debuts immune-boosting juices",
+          "link": "https://www.fooddive.com/news/simply-coca-cola-immune-support-functional-juice/886147/",
+          "pubDate": "Thu, 17 Dec 2026 09:31:00 -0500",
+          "description": "Simply Immune aims to help position the brand as more “benefit-led,” according to an executive, as consumers increasingly seek out functional beverages.",
+          "category": "ingredients",
+          "score": 58,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle ingredients.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle ingredients.",
+          "reason_en": "Recent signal found in specialist sources. Hot item. Ingredients angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Ingredientenhoek."
+        },
+        {
+          "source": "Food Dive",
+          "feedUrl": "https://www.fooddive.com/feeds/news/",
+          "title": "Suja Life majority shareholder weighs takeover bid",
+          "link": "https://www.fooddive.com/news/suja-life-paine-schwartz-partners-weigh-go-private-deal/886144/",
+          "pubDate": "Thu, 17 Dec 2026 09:17:00 -0500",
+          "description": "Paine Schwartz Partners is encouraging the board to consider strategic transactions months after the Slice Soda maker went public.",
           "category": "ingredients",
           "score": 58,
           "matchedKeywords": [],
@@ -2097,6 +2082,23 @@
           "reason_nl": "Signaal gedetecteerd rond ingredient, ingredients. Op te volgen in de tijd. Ingredientenhoek."
         },
         {
+          "source": "Google News - ingredient development",
+          "feedUrl": "https://news.google.com/rss/search?q=%28%22food+ingredients%22+OR+%22ingredient+innovation%22+OR+%22novel+food+ingredient%22+OR+%22alternative+protein+ingredients%22%29&hl=fr&gl=FR&ceid=FR:fr",
+          "title": "RIMAN Highlights Product and Ingredient Innovation at RIMAN North America Convention 2026 - PR Newswire Canada",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZGN2NDZUVTFiLVpvNUpOaElkQzlPYU9JMnVGLUFpek13dElYTVdQMTNidFFlQ2ZzLUloNFV3dGFtOWdLUk5JcVNQcVBXaHZWN2syYkhQM2JSRjlrNEZxcEpxaHByQlo3Rnd5UTVteTQzaGN5ZHpZR01lVWY5ZS1JOF9aUWkzVDhNTzZYcmgyMEZPS0h2Q1hlcmlGRjFUVURqeTN4Um8tdDNMTktxVGw0UlU3SmFRNGhXSWRiM2ZaZTd1WDdXY3pLSmtxZUZKWU5PaExvTzVBWWVIc3R4dUE?oc=5",
+          "pubDate": "Fri, 14 Aug 2026 07:00:00 GMT",
+          "description": "RIMAN Highlights Product and Ingredient Innovation at RIMAN North America Convention 2026 PR Newswire Canada",
+          "category": "ingredients",
+          "score": 52,
+          "matchedKeywords": [
+            "ingredient"
+          ],
+          "reason": "Signal detecte autour de ingredient. A suivre dans la duree. Angle ingredients.",
+          "reason_fr": "Signal detecte autour de ingredient. A suivre dans la duree. Angle ingredients.",
+          "reason_en": "Signal detected around ingredient. Worth tracking over time. Ingredients angle.",
+          "reason_nl": "Signaal gedetecteerd rond ingredient. Op te volgen in de tijd. Ingredientenhoek."
+        },
+        {
           "source": "Food Business News - Ingredients",
           "feedUrl": "https://www.foodbusinessnews.net/rss/topic/335-ingredients",
           "title": "Slideshow: Seasonal menu innovations debut",
@@ -2157,21 +2159,6 @@
           "reason_fr": "Signal recent repere dans les sources specialisees. A suivre dans la duree. Angle ingredients.",
           "reason_en": "Recent signal found in specialist sources. Worth tracking over time. Ingredients angle.",
           "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Op te volgen in de tijd. Ingredientenhoek."
-        },
-        {
-          "source": "Food Business News - Ingredients",
-          "feedUrl": "https://www.foodbusinessnews.net/rss/topic/335-ingredients",
-          "title": "Slideshow: Sweet innovations debut for Valentine’s Day",
-          "link": "https://www.foodbusinessnews.net/articles/29828-slideshow-sweet-innovations-debut-for-valentines-day",
-          "pubDate": "Wed, 18 Feb 2026 09:29:43 -0500",
-          "description": "Introductions spanned across the ready-to-drink beverage, confectionery and foodservice categories.",
-          "category": "ingredients",
-          "score": 46,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. A suivre dans la duree. Angle ingredients.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. A suivre dans la duree. Angle ingredients.",
-          "reason_en": "Recent signal found in specialist sources. Worth tracking over time. Ingredients angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Op te volgen in de tijd. Ingredientenhoek."
         }
       ]
     },
@@ -2199,21 +2186,21 @@
       "total": 36,
       "items": [
         {
-          "source": "Food Dive - Deals",
-          "feedUrl": "https://www.fooddive.com/feeds/news/",
-          "title": "Kraft Heinz accelerates hiring as Jell-O maker ramps up innovation goals",
-          "link": "https://www.fooddive.com/news/Kraft-heinz-innovation-snacking-workers-hiring-jell-o-frozen/877241/",
-          "pubDate": "Thu, 17 Dec 2026 07:45:00 -0500",
-          "description": "The food giant will have filled more than 400 positions as it looks to return to “the right level of investment behind the organization,” according to its North American president.",
+          "source": "AgFunderNews",
+          "feedUrl": "https://www.agfundernews.com/feed",
+          "title": "Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows",
+          "link": "https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows",
+          "pubDate": "Fri, 18 Dec 2026 21:54:40 +0000",
+          "description": "Following the November acquisition, Orchard will become part of Deere's small agriculture and turf segment. The post Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows appeared first on AgFunderNews .",
           "category": "ma",
           "score": 75,
           "matchedKeywords": [
-            "investment"
+            "acquisition"
           ],
-          "reason": "Signal detecte autour de investment. Actualite chaude. Angle operations strategiques.",
-          "reason_fr": "Signal detecte autour de investment. Actualite chaude. Angle operations strategiques.",
-          "reason_en": "Signal detected around investment. Hot item. Strategic transactions angle.",
-          "reason_nl": "Signaal gedetecteerd rond investment. Actueel signaal. Strategische transactieshoek."
+          "reason": "Signal detecte autour de acquisition. Actualite chaude. Angle operations strategiques.",
+          "reason_fr": "Signal detecte autour de acquisition. Actualite chaude. Angle operations strategiques.",
+          "reason_en": "Signal detected around acquisition. Hot item. Strategic transactions angle.",
+          "reason_nl": "Signaal gedetecteerd rond acquisition. Actueel signaal. Strategische transactieshoek."
         },
         {
           "source": "Food Dive - Deals",
@@ -2250,64 +2237,19 @@
         {
           "source": "Food Dive - Deals",
           "feedUrl": "https://www.fooddive.com/feeds/news/",
-          "title": "Darling abandons collagen business spinout",
-          "link": "https://www.fooddive.com/news/Darling-ends-tessenderlo-collagen-spinout-ingredients/886187/",
-          "pubDate": "Thu, 17 Dec 2026 12:23:00 -0500",
-          "description": "The company scrapped a joint venture with Tessenderlo Group after regulatory conditions “made it impossible to execute on terms that made financial sense.”",
+          "title": "Kraft Heinz accelerates hiring as Jell-O maker ramps up innovation goals",
+          "link": "https://www.fooddive.com/news/Kraft-heinz-innovation-snacking-workers-hiring-jell-o-frozen/877241/",
+          "pubDate": "Thu, 17 Dec 2026 07:45:00 -0500",
+          "description": "The food giant will have filled more than 400 positions as it looks to return to “the right level of investment behind the organization,” according to its North American president.",
           "category": "ma",
           "score": 69,
           "matchedKeywords": [
-            "joint venture"
+            "investment"
           ],
-          "reason": "Signal detecte autour de joint venture. Actualite chaude. Angle operations strategiques.",
-          "reason_fr": "Signal detecte autour de joint venture. Actualite chaude. Angle operations strategiques.",
-          "reason_en": "Signal detected around joint venture. Hot item. Strategic transactions angle.",
-          "reason_nl": "Signaal gedetecteerd rond joint venture. Actueel signaal. Strategische transactieshoek."
-        },
-        {
-          "source": "AgFunderNews",
-          "feedUrl": "https://www.agfundernews.com/feed",
-          "title": "AgriFood Signals: Planet A closes $214m second fund, gas fermentation gets $80m boost",
-          "link": "https://agfundernews.com/agrifood-signals-planet-a-closes-214m-second-fund-gas-fermentation-gets-80m-boost",
-          "pubDate": "Thu, 17 Dec 2026 20:15:04 +0000",
-          "description": "Plus: Dubai's new Gigafarm The post AgriFood Signals: Planet A closes $214m second fund, gas fermentation gets $80m boost appeared first on AgFunderNews .",
-          "category": "ma",
-          "score": 64,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle operations strategiques.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle operations strategiques.",
-          "reason_en": "Recent signal found in specialist sources. Hot item. Strategic transactions angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Strategische transactieshoek."
-        },
-        {
-          "source": "Food Dive - Deals",
-          "feedUrl": "https://www.fooddive.com/feeds/news/",
-          "title": "Coca-Cola’s Simply debuts immune-boosting juices",
-          "link": "https://www.fooddive.com/news/simply-coca-cola-immune-support-functional-juice/886147/",
-          "pubDate": "Thu, 17 Dec 2026 09:31:00 -0500",
-          "description": "Simply Immune aims to help position the brand as more “benefit-led,” according to an executive, as consumers increasingly seek out functional beverages.",
-          "category": "ma",
-          "score": 64,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle operations strategiques.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle operations strategiques.",
-          "reason_en": "Recent signal found in specialist sources. Hot item. Strategic transactions angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Strategische transactieshoek."
-        },
-        {
-          "source": "Food Dive - Deals",
-          "feedUrl": "https://www.fooddive.com/feeds/news/",
-          "title": "Suja Life majority shareholder weighs takeover bid",
-          "link": "https://www.fooddive.com/news/suja-life-paine-schwartz-partners-weigh-go-private-deal/886144/",
-          "pubDate": "Thu, 17 Dec 2026 09:17:00 -0500",
-          "description": "Paine Schwartz Partners is encouraging the board to consider strategic transactions months after the Slice Soda maker went public.",
-          "category": "ma",
-          "score": 64,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle operations strategiques.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle operations strategiques.",
-          "reason_en": "Recent signal found in specialist sources. Hot item. Strategic transactions angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Strategische transactieshoek."
+          "reason": "Signal detecte autour de investment. Actualite chaude. Angle operations strategiques.",
+          "reason_fr": "Signal detecte autour de investment. Actualite chaude. Angle operations strategiques.",
+          "reason_en": "Signal detected around investment. Hot item. Strategic transactions angle.",
+          "reason_nl": "Signaal gedetecteerd rond investment. Actueel signaal. Strategische transactieshoek."
         },
         {
           "source": "AgFunderNews",
@@ -2402,6 +2344,23 @@
           "reason_fr": "Signal detecte autour de m&a. Actualite chaude. Angle operations strategiques.",
           "reason_en": "Signal detected around m&a. Hot item. Strategic transactions angle.",
           "reason_nl": "Signaal gedetecteerd rond m&a. Actueel signaal. Strategische transactieshoek."
+        },
+        {
+          "source": "Food Dive - Deals",
+          "feedUrl": "https://www.fooddive.com/feeds/news/",
+          "title": "Darling abandons collagen business spinout",
+          "link": "https://www.fooddive.com/news/Darling-ends-tessenderlo-collagen-spinout-ingredients/886187/",
+          "pubDate": "Thu, 17 Dec 2026 12:23:00 -0500",
+          "description": "The company scrapped a joint venture with Tessenderlo Group after regulatory conditions “made it impossible to execute on terms that made financial sense.”",
+          "category": "ma",
+          "score": 63,
+          "matchedKeywords": [
+            "joint venture"
+          ],
+          "reason": "Signal detecte autour de joint venture. Actualite chaude. Angle operations strategiques.",
+          "reason_fr": "Signal detecte autour de joint venture. Actualite chaude. Angle operations strategiques.",
+          "reason_en": "Signal detected around joint venture. Hot item. Strategic transactions angle.",
+          "reason_nl": "Signaal gedetecteerd rond joint venture. Actueel signaal. Strategische transactieshoek."
         },
         {
           "source": "AgFunderNews",
@@ -2513,6 +2472,51 @@
         {
           "source": "AgFunderNews",
           "feedUrl": "https://www.agfundernews.com/feed",
+          "title": "AgriFood Signals: Planet A closes $214m second fund, gas fermentation gets $80m boost",
+          "link": "https://agfundernews.com/agrifood-signals-planet-a-closes-214m-second-fund-gas-fermentation-gets-80m-boost",
+          "pubDate": "Thu, 17 Dec 2026 20:15:04 +0000",
+          "description": "Plus: Dubai's new Gigafarm The post AgriFood Signals: Planet A closes $214m second fund, gas fermentation gets $80m boost appeared first on AgFunderNews .",
+          "category": "ma",
+          "score": 58,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle operations strategiques.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle operations strategiques.",
+          "reason_en": "Recent signal found in specialist sources. Hot item. Strategic transactions angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Strategische transactieshoek."
+        },
+        {
+          "source": "Food Dive - Deals",
+          "feedUrl": "https://www.fooddive.com/feeds/news/",
+          "title": "Coca-Cola’s Simply debuts immune-boosting juices",
+          "link": "https://www.fooddive.com/news/simply-coca-cola-immune-support-functional-juice/886147/",
+          "pubDate": "Thu, 17 Dec 2026 09:31:00 -0500",
+          "description": "Simply Immune aims to help position the brand as more “benefit-led,” according to an executive, as consumers increasingly seek out functional beverages.",
+          "category": "ma",
+          "score": 58,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle operations strategiques.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle operations strategiques.",
+          "reason_en": "Recent signal found in specialist sources. Hot item. Strategic transactions angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Strategische transactieshoek."
+        },
+        {
+          "source": "Food Dive - Deals",
+          "feedUrl": "https://www.fooddive.com/feeds/news/",
+          "title": "Suja Life majority shareholder weighs takeover bid",
+          "link": "https://www.fooddive.com/news/suja-life-paine-schwartz-partners-weigh-go-private-deal/886144/",
+          "pubDate": "Thu, 17 Dec 2026 09:17:00 -0500",
+          "description": "Paine Schwartz Partners is encouraging the board to consider strategic transactions months after the Slice Soda maker went public.",
+          "category": "ma",
+          "score": 58,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle operations strategiques.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle operations strategiques.",
+          "reason_en": "Recent signal found in specialist sources. Hot item. Strategic transactions angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Strategische transactieshoek."
+        },
+        {
+          "source": "AgFunderNews",
+          "feedUrl": "https://www.agfundernews.com/feed",
           "title": "The Yield Lab Europe hits €50m first close for fund two: ‘Having a piece of software is no longer a moat’",
           "link": "https://agfundernews.com/the-yield-lab-europe-hits-e50m-first-close-for-fund-two-having-a-piece-of-software-is-no-longer-a-moat",
           "pubDate": "Thu, 17 Dec 2026 05:01:33 +0000",
@@ -2586,24 +2590,6 @@
           "reason_fr": "Signal detecte autour de m&a. A suivre dans la duree. Angle operations strategiques.",
           "reason_en": "Signal detected around m&a. Worth tracking over time. Strategic transactions angle.",
           "reason_nl": "Signaal gedetecteerd rond m&a. Op te volgen in de tijd. Strategische transactieshoek."
-        },
-        {
-          "source": "AgFunderNews",
-          "feedUrl": "https://www.agfundernews.com/feed",
-          "title": "Guest article: Is agtech actually helping farmers or just forgetting about them?",
-          "link": "https://agfundernews.com/guest-article-is-agtech-actually-helping-farmers-or-just-forgetting-about-them",
-          "pubDate": "Thu, 19 Nov 2026 16:06:16 +0000",
-          "description": "Every new tool, investment and rule should start with a simple check: Was a farmer in the room when it was built? The post Guest article: Is agtech actually helping farmers or just forgetting about them? appeared first on AgFunderNews .",
-          "category": "ma",
-          "score": 54,
-          "matchedKeywords": [
-            "investment",
-            "m&a"
-          ],
-          "reason": "Signal detecte autour de investment, m&a. A suivre dans la duree. Angle operations strategiques.",
-          "reason_fr": "Signal detecte autour de investment, m&a. A suivre dans la duree. Angle operations strategiques.",
-          "reason_en": "Signal detected around investment, m&a. Worth tracking over time. Strategic transactions angle.",
-          "reason_nl": "Signaal gedetecteerd rond investment, m&a. Op te volgen in de tijd. Strategische transactieshoek."
         },
         {
           "source": "Google News - food M&A",
@@ -2747,22 +2733,40 @@
         {
           "source": "AgFunderNews",
           "feedUrl": "https://www.agfundernews.com/feed",
-          "title": "Cultivated meat industry erupts over Rollins’ ‘repeal and roll back’ remarks",
-          "link": "https://agfundernews.com/cultivated-meat-industry-erupts-over-rollins-repeal-and-roll-back-remarks",
-          "pubDate": "Thu, 10 Dec 2026 20:39:54 +0000",
-          "description": "USDA secretary Brooke Rollins sent shockwaves through the beleaguered cultivated meat sector this week with a threat to \"repeal and roll back\" the regulatory framework governing the nascent sector on the grounds that it is \"not real food.\" The post Cultivated meat industry erupts over Rollins’ ‘repeal and roll back’ remarks appeared first on AgFunderNews .",
+          "title": "Guest article: Is agtech actually helping farmers or just forgetting about them?",
+          "link": "https://agfundernews.com/guest-article-is-agtech-actually-helping-farmers-or-just-forgetting-about-them",
+          "pubDate": "Thu, 19 Nov 2026 16:06:16 +0000",
+          "description": "Every new tool, investment and rule should start with a simple check: Was a farmer in the room when it was built? The post Guest article: Is agtech actually helping farmers or just forgetting about them? appeared first on AgFunderNews .",
           "category": "ma",
           "score": 50,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. A suivre dans la duree. Angle operations strategiques.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. A suivre dans la duree. Angle operations strategiques.",
-          "reason_en": "Recent signal found in specialist sources. Worth tracking over time. Strategic transactions angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Op te volgen in de tijd. Strategische transactieshoek."
+          "matchedKeywords": [
+            "investment",
+            "m&a"
+          ],
+          "reason": "Signal detecte autour de investment, m&a. A suivre dans la duree. Angle operations strategiques.",
+          "reason_fr": "Signal detecte autour de investment, m&a. A suivre dans la duree. Angle operations strategiques.",
+          "reason_en": "Signal detected around investment, m&a. Worth tracking over time. Strategic transactions angle.",
+          "reason_nl": "Signaal gedetecteerd rond investment, m&a. Op te volgen in de tijd. Strategische transactieshoek."
         }
       ]
     }
   },
   "digest": [
+    {
+      "category": "tech",
+      "label_fr": "Technologies",
+      "label_en": "Technology",
+      "label_nl": "Technologie",
+      "title": "Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows",
+      "source": "AgFunderNews",
+      "link": "https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows",
+      "pubDate": "Fri, 18 Dec 2026 21:54:40 +0000",
+      "score": 90,
+      "reason": "Signal detecte autour de robotics, ai. Actualite chaude. Angle technologie.",
+      "reason_fr": "Signal detecte autour de robotics, ai. Actualite chaude. Angle technologie.",
+      "reason_en": "Signal detected around robotics, ai. Hot item. Technology angle.",
+      "reason_nl": "Signaal gedetecteerd rond robotics, ai. Actueel signaal. Technologiehoek."
+    },
     {
       "category": "tech",
       "label_fr": "Technologies",
@@ -2839,49 +2843,19 @@
       "reason_nl": "Signaal gedetecteerd rond launch. Actueel signaal. Sensorische trendhoek."
     },
     {
-      "category": "aroma",
-      "label_fr": "Aromatique",
-      "label_en": "Flavour regulation",
-      "label_nl": "Aromaregulering",
-      "title": "EU Sets First Maximum Limits for Mineral Oil Aromatic Hydrocarbons in Food",
-      "source": "Food Safety - Regulatory",
-      "link": "https://www.food-safety.com/articles/12116-eu-sets-first-maximum-limits-for-mineral-oil-aromatic-hydrocarbons-in-food",
-      "pubDate": "Thu, 17 Dec 2026 09:23:00 -0500",
-      "score": 75,
-      "reason": "Signal detecte autour de regulation. Actualite chaude. Angle regulation aromatique.",
-      "reason_fr": "Signal detecte autour de regulation. Actualite chaude. Angle regulation aromatique.",
-      "reason_en": "Signal detected around regulation. Hot item. Flavour regulation angle.",
-      "reason_nl": "Signaal gedetecteerd rond regulation. Actueel signaal. Aromareguleringhoek."
-    },
-    {
       "category": "ma",
       "label_fr": "M&A",
       "label_en": "M&A",
       "label_nl": "M&A",
-      "title": "Kraft Heinz accelerates hiring as Jell-O maker ramps up innovation goals",
-      "source": "Food Dive - Deals",
-      "link": "https://www.fooddive.com/news/Kraft-heinz-innovation-snacking-workers-hiring-jell-o-frozen/877241/",
-      "pubDate": "Thu, 17 Dec 2026 07:45:00 -0500",
+      "title": "Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows",
+      "source": "AgFunderNews",
+      "link": "https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows",
+      "pubDate": "Fri, 18 Dec 2026 21:54:40 +0000",
       "score": 75,
-      "reason": "Signal detecte autour de investment. Actualite chaude. Angle operations strategiques.",
-      "reason_fr": "Signal detecte autour de investment. Actualite chaude. Angle operations strategiques.",
-      "reason_en": "Signal detected around investment. Hot item. Strategic transactions angle.",
-      "reason_nl": "Signaal gedetecteerd rond investment. Actueel signaal. Strategische transactieshoek."
-    },
-    {
-      "category": "tech",
-      "label_fr": "Technologies",
-      "label_en": "Technology",
-      "label_nl": "Technologie",
-      "title": "Smurfit Westrock leans on its MRFs for recovered fiber amid high OCC prices",
-      "source": "Packaging Dive",
-      "link": "https://www.packagingdive.com/news/smurfit-westrock-marietta-mrf-fiber-occ-sourcing-recycling-mills/886025/",
-      "pubDate": "Thu, 17 Dec 2026 10:58:00 -0500",
-      "score": 74,
-      "reason": "Signal detecte autour de automation, ia. Actualite chaude. Angle technologie.",
-      "reason_fr": "Signal detecte autour de automation, ia. Actualite chaude. Angle technologie.",
-      "reason_en": "Signal detected around automation, ia. Hot item. Technology angle.",
-      "reason_nl": "Signaal gedetecteerd rond automation, ia. Actueel signaal. Technologiehoek."
+      "reason": "Signal detecte autour de acquisition. Actualite chaude. Angle operations strategiques.",
+      "reason_fr": "Signal detecte autour de acquisition. Actualite chaude. Angle operations strategiques.",
+      "reason_en": "Signal detected around acquisition. Hot item. Strategic transactions angle.",
+      "reason_nl": "Signaal gedetecteerd rond acquisition. Actueel signaal. Strategische transactieshoek."
     },
     {
       "category": "aroma",
@@ -2942,6 +2916,21 @@
       "reason_fr": "Signal detecte autour de ingredient, ingredients, nutrition. A suivre dans la duree. Angle ingredients.",
       "reason_en": "Signal detected around ingredient, ingredients, nutrition. Worth tracking over time. Ingredients angle.",
       "reason_nl": "Signaal gedetecteerd rond ingredient, ingredients, nutrition. Op te volgen in de tijd. Ingredientenhoek."
+    },
+    {
+      "category": "ingredients",
+      "label_fr": "Ingredients",
+      "label_en": "Ingredients",
+      "label_nl": "Ingredienten",
+      "title": "Slideshow: Trending flavors, co-branded menu items driving innovation",
+      "source": "Food Business News - Ingredients",
+      "link": "https://www.foodbusinessnews.net/articles/31526-slideshow-trending-flavors-co-branded-menu-items-driving-innovation",
+      "pubDate": "Fri, 18 Dec 2026 11:00:00 -0500",
+      "score": 70,
+      "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle ingredients.",
+      "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle ingredients.",
+      "reason_en": "Recent signal found in specialist sources. Hot item. Ingredients angle.",
+      "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Ingredientenhoek."
     }
   ],
   "errors": []

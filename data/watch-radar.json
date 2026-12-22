@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:59:18.694Z",
+  "generatedAt": "2026-12-22T12:42:17.130Z",
   "generatedBy": "site/tools/build-watch-radar.py",
   "totals": {
     "categories": 5,
@@ -73,20 +73,19 @@
         {
           "source": "Packaging Dive",
           "feedUrl": "https://www.packagingdive.com/feeds/news/",
-          "title": "Saint-Gobain to buy Greif mill in Georgia, avoiding closure",
-          "link": "https://www.packagingdive.com/news/greif-sell-sweetwater-mill-austell-georgia-saint-gobain-gypsum-paper/877208/",
-          "pubDate": "Mon, 14 Dec 2026 12:20:00 -0500",
-          "description": "Greif previously had announced it would close the Sweetwater mill in Austell, Georgia, but operations now will continue until the deal is finalized next year. Saint-Gobain plans to convert the mill to solely produce gypsum paper.",
+          "title": "Containerboard, boxboard prices remained flat in December",
+          "link": "https://www.packagingdive.com/news/december-2026-fiber-pricing-containerboard-boxboard-fastmarkets/886324/",
+          "pubDate": "Mon, 21 Dec 2026 12:12:00 -0500",
+          "description": "Ending a quarter of no price movement, containerboard producers’ net gains for 2026 stand at $170 per ton.",
           "category": "tech",
-          "score": 78,
+          "score": 74,
           "matchedKeywords": [
-            "ai",
-            "ia"
+            "ai"
           ],
-          "reason": "Signal detecte autour de ai, ia. Actualite chaude. Angle technologie.",
-          "reason_fr": "Signal detecte autour de ai, ia. Actualite chaude. Angle technologie.",
-          "reason_en": "Signal detected around ai, ia. Hot item. Technology angle.",
-          "reason_nl": "Signaal gedetecteerd rond ai, ia. Actueel signaal. Technologiehoek."
+          "reason": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
+          "reason_fr": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
+          "reason_en": "Signal detected around ai. Hot item. Technology angle.",
+          "reason_nl": "Signaal gedetecteerd rond ai. Actueel signaal. Technologiehoek."
         },
         {
           "source": "AgFunderNews",
@@ -161,38 +160,22 @@
           "reason_nl": "Signaal gedetecteerd rond robotics, ai. Op te volgen in de tijd. Technologiehoek."
         },
         {
-          "source": "Google News - technologies agroalimentaires",
-          "feedUrl": "https://news.google.com/rss/search?q=%28%22technologie+agroalimentaire%22+OR+%22transformation+alimentaire%22+OR+%22fermentation+de+precision%22+OR+%22ingredients+innovants%22%29&hl=fr&gl=FR&ceid=FR:fr",
-          "title": "PrairiesCan lance le Fonds regional d'innovation pour la transformation alimentaire en Alberta, en Saskatchewan et au Manitoba - Les Affaires",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUkVla3c0SHl6bnpGc0dLa3FGa2gxZVB2YmJpZ1RDWVd4cUp2ZzN5UVdrcXA3cHBkZi1DQkNiMTA4YUloYkJjVWw1N0RnNE04RlB2dFc0U3lOLU5acU01MHNZcWtOTWhFQ00yV3dNTkFXODVfMFNscDU5NW52RWsyQ2RTTkVTM1lJNU1xdS1rTFBDeWxOUFJsMlNjZElrc3Nqc0xvVlVYc040NUVGS1pta2tPeFF1aDdZVkxWZ0toWXdzcjhfem91V2MxMFlCMHVRblZGc01YblRqamNYd0RONzhlY2daN1A4NFBBRUR6OTRYMkZpX2pXX0lUZkxDbGhqVWZJSA?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 22:57:39 GMT",
-          "description": "PrairiesCan lance le Fonds regional d'innovation pour la transformation alimentaire en Alberta, en Saskatchewan et au Manitoba Les Affaires",
+          "source": "Packaging Dive",
+          "feedUrl": "https://www.packagingdive.com/feeds/news/",
+          "title": "Saint-Gobain to buy Greif mill in Georgia, avoiding closure",
+          "link": "https://www.packagingdive.com/news/greif-sell-sweetwater-mill-austell-georgia-saint-gobain-gypsum-paper/877208/",
+          "pubDate": "Mon, 14 Dec 2026 12:20:00 -0500",
+          "description": "Greif previously had announced it would close the Sweetwater mill in Austell, Georgia, but operations now will continue until the deal is finalized next year. Saint-Gobain plans to convert the mill to solely produce gypsum paper.",
           "category": "tech",
           "score": 70,
           "matchedKeywords": [
-            "ai"
+            "ai",
+            "ia"
           ],
-          "reason": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
-          "reason_fr": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
-          "reason_en": "Signal detected around ai. Hot item. Technology angle.",
-          "reason_nl": "Signaal gedetecteerd rond ai. Actueel signaal. Technologiehoek."
-        },
-        {
-          "source": "Google News - technologies agroalimentaires",
-          "feedUrl": "https://news.google.com/rss/search?q=%28%22technologie+agroalimentaire%22+OR+%22transformation+alimentaire%22+OR+%22fermentation+de+precision%22+OR+%22ingredients+innovants%22%29&hl=fr&gl=FR&ceid=FR:fr",
-          "title": "Fonds régional d’innovation pour la transformation alimentaire en Colombie-Britannique - Canada.ca",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRktYU3NfeF9GTndCZ0xrMkdtTXJjWXltRXM5YTFOcWtyQmZRbk15X1NXcURiOEFkb1JIZVZwVDJuVmljUndQUlBDSDMxOWNYdUNXbmhNYm9SelMtVUZEZWFBNGE0dDVxeHlNcVpCcnNZTTlEalJIUjFkSFRVdm02am5fX1dNQzBreFY0MW91Rnl6bjNLSU1ueS1wcm5ua1BXQ1FtemJ3VzBDTWU5LUtpYVBaekZ6QzZSTFY0dHJVYkNRRlNCQUY1SkJhTzlFNVBXTGhvYUxGbHVDV21jSXZj?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 18:24:23 GMT",
-          "description": "Fonds régional d’innovation pour la transformation alimentaire en Colombie-Britannique Canada.ca",
-          "category": "tech",
-          "score": 70,
-          "matchedKeywords": [
-            "ai"
-          ],
-          "reason": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
-          "reason_fr": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
-          "reason_en": "Signal detected around ai. Hot item. Technology angle.",
-          "reason_nl": "Signaal gedetecteerd rond ai. Actueel signaal. Technologiehoek."
+          "reason": "Signal detecte autour de ai, ia. A suivre dans la duree. Angle technologie.",
+          "reason_fr": "Signal detecte autour de ai, ia. A suivre dans la duree. Angle technologie.",
+          "reason_en": "Signal detected around ai, ia. Worth tracking over time. Technology angle.",
+          "reason_nl": "Signaal gedetecteerd rond ai, ia. Op te volgen in de tijd. Technologiehoek."
         },
         {
           "source": "Packaging Dive",
@@ -370,23 +353,6 @@
           "reason_nl": "Signaal gedetecteerd rond ai. Actueel signaal. Technologiehoek."
         },
         {
-          "source": "Google News - technologies agroalimentaires",
-          "feedUrl": "https://news.google.com/rss/search?q=%28%22technologie+agroalimentaire%22+OR+%22transformation+alimentaire%22+OR+%22fermentation+de+precision%22+OR+%22ingredients+innovants%22%29&hl=fr&gl=FR&ceid=FR:fr",
-          "title": "Investissements dans le secteur bioalimentaire - Gouvernement du Québec",
-          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNU2ZELXJiLWYtanU2Y3NiV2ZrT3ZyOVBydmw4V09LVmJiaFd4QlhLREllS2cxTmJtTDZyRnR2LWVaU1ZiZ3pBNGE2dnk3YXRWZHBSYlMyN2hUa0VXUzZqNHU0Tzlld1F4Q3RVUkNzbjEtbExWcWlfaUJXLTBaelBMc20tNWk1c1JvcGVqUEFwa1JxSy1MNnZHWmYtakxJY25STjhxZTRYY1Jqd0V1Ym43RlQtRUdYVEc1MnVMRmozb3pMTk9VUkwxUkh3bVRHUDkweTViTExvei1OUlBPQ3E5dEdha2JYNWE2RG1SMi1UVWVjdUxMb1BHdGE1Yi16Q3ZJcnFpTHloRlktZUp4MEt0VWY4b04?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
-          "description": "Investissements dans le secteur bioalimentaire Gouvernement du Québec",
-          "category": "tech",
-          "score": 64,
-          "matchedKeywords": [
-            "ai"
-          ],
-          "reason": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
-          "reason_fr": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
-          "reason_en": "Signal detected around ai. Hot item. Technology angle.",
-          "reason_nl": "Signaal gedetecteerd rond ai. Actueel signaal. Technologiehoek."
-        },
-        {
           "source": "AgFunderNews",
           "feedUrl": "https://www.agfundernews.com/feed",
           "title": "El Salvador’s TLÁLOC aims to build the standard for digital agriculture and cybersecurity in the Northern Triangle",
@@ -439,72 +405,34 @@
           "reason_nl": "Signaal gedetecteerd rond ia. Actueel signaal. Technologiehoek."
         },
         {
-          "source": "Google News - technologies agroalimentaires",
-          "feedUrl": "https://news.google.com/rss/search?q=%28%22technologie+agroalimentaire%22+OR+%22transformation+alimentaire%22+OR+%22fermentation+de+precision%22+OR+%22ingredients+innovants%22%29&hl=fr&gl=FR&ceid=FR:fr",
-          "title": "PrairiesCan lance un fonds pour la transformation alimentaire offrant jusqu’à 10 millions de dollars par projet - Traders Union",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRTdETWp3UnBWWGxtQWdtY19QNk9fQ0JwVTRJLXF5cjlEeGpqc0hmUkNVWUhsVWozdDlnYWNmTm90aFRuNlVxbDJPRFFkbWRxZUdkbXBtcjlqZXJCTmV1bjI4LTEyTDZ4Yl90c2NQNnh0YjBrd1RoWWNJekpobHdPYkx6YzlTZ19IV19VV25yMlNLeXc?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 23:31:38 GMT",
-          "description": "PrairiesCan lance un fonds pour la transformation alimentaire offrant jusqu’à 10 millions de dollars par projet Traders Union",
+          "source": "AgFunderNews",
+          "feedUrl": "https://www.agfundernews.com/feed",
+          "title": "🎥 The AgFunderNews festive roundtable: Food fights, virtual fences and the road to 2027",
+          "link": "https://agfundernews.com/%f0%9f%8e%a5-the-agfundernews-festive-roundtable-food-fights-virtual-fences-and-the-road-to-2027",
+          "pubDate": "Mon, 21 Dec 2026 11:00:03 +0000",
+          "description": "From Brooke Rollins' cultivated meat bombshell to Monarch Tractor's collapse, 2026 has been another rollercoaster ride for agrifoodtech. The post 🎥 The AgFunderNews festive roundtable: Food fights, virtual fences and the road to 2027 appeared first on AgFunderNews .",
           "category": "tech",
           "score": 64,
-          "matchedKeywords": [
-            "ai"
-          ],
-          "reason": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
-          "reason_fr": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
-          "reason_en": "Signal detected around ai. Hot item. Technology angle.",
-          "reason_nl": "Signaal gedetecteerd rond ai. Actueel signaal. Technologiehoek."
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle technologie.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle technologie.",
+          "reason_en": "Recent signal found in specialist sources. Hot item. Technology angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Technologiehoek."
         },
         {
-          "source": "Google News - technologies agroalimentaires",
-          "feedUrl": "https://news.google.com/rss/search?q=%28%22technologie+agroalimentaire%22+OR+%22transformation+alimentaire%22+OR+%22fermentation+de+precision%22+OR+%22ingredients+innovants%22%29&hl=fr&gl=FR&ceid=FR:fr",
-          "title": "Le Canada ouvre un fonds de transformation alimentaire aux demandeurs du Nord - Traders Union",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZEZzd3BzRlRkeTlyUlh6RzViMUd6TDhmU05mZ2tfWFR1ZTY4bHk2b2tSdWlDU1RMLVFKc1ZrYm5jUm1ITG1iQ3Bzc0lXcEdSNFNpWjl0S0prRlJieGxhbklZcHF2X2NQRDl0NzNYSzd4YnVjNDlycDA5WU9oYVRyTk13ZXJRc2FBMTQ1ektINFdwSEJHMHBiamdld19veUdpdHNwVWI5OA?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 22:25:51 GMT",
-          "description": "Le Canada ouvre un fonds de transformation alimentaire aux demandeurs du Nord Traders Union",
+          "source": "Packaging Dive",
+          "feedUrl": "https://www.packagingdive.com/feeds/news/",
+          "title": "DuPont acquiring Nelipak in $1.63B all-cash healthcare packaging deal",
+          "link": "https://www.packagingdive.com/news/dupont-acquiring-nelipak-healthcare-medical-device-packaging/886401/",
+          "pubDate": "Mon, 21 Dec 2026 10:00:00 -0500",
+          "description": "After being under private equity, Nelipak is poised to help DuPont grow healthcare to more than 30% of its portfolio by expanding capabilities in medical device packaging designs.",
           "category": "tech",
           "score": 64,
-          "matchedKeywords": [
-            "ai"
-          ],
-          "reason": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
-          "reason_fr": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
-          "reason_en": "Signal detected around ai. Hot item. Technology angle.",
-          "reason_nl": "Signaal gedetecteerd rond ai. Actueel signaal. Technologiehoek."
-        },
-        {
-          "source": "Google News - technologies agroalimentaires",
-          "feedUrl": "https://news.google.com/rss/search?q=%28%22technologie+agroalimentaire%22+OR+%22transformation+alimentaire%22+OR+%22fermentation+de+precision%22+OR+%22ingredients+innovants%22%29&hl=fr&gl=FR&ceid=FR:fr",
-          "title": "Le gouvernement du Canada accepte les demandes pour faire croître le secteur de la transformation alimentaire du Canada atlantique - Canada.ca",
-          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNUWl1QXo4OGVVNEkyLW0wOEQ4bnc0czBTUVIxclYwS2FnYUhFb3hPc2czaGJoZjdnenpCR0V0NDhjbnNqR3ItVXNpUXNoTjZUWEVRVTU2enNidG5uc1Joa3ViUm9FZUF2YnlUU0hZeUE0dHR0R29va2VMeTZLTjM3bmJuUHFETHF3dDJaZE1XSjhfaURQLWZmclpHUngyODRURWxsRmszUG12UVBSV2tzVWxXdjlSSmpSc3RJdUpLRjRZRWUtSXEteGdIQmEwZGo0VkxBTUo2aGpWQWZKTGFoVXBFcjJacm9jMjNkRXkyZFJjOXJSUUYxOXRNYXZvdENNYmtCbG93cUxobzQ2OEFlaEJHR041Yk8xVjZKUFpGZlpYbTNiUUpPOHBJa1hSN3A3b3B5X2RPUkRndGVmakE?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 20:33:30 GMT",
-          "description": "Le gouvernement du Canada accepte les demandes pour faire croître le secteur de la transformation alimentaire du Canada atlantique Canada.ca",
-          "category": "tech",
-          "score": 64,
-          "matchedKeywords": [
-            "ai"
-          ],
-          "reason": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
-          "reason_fr": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
-          "reason_en": "Signal detected around ai. Hot item. Technology angle.",
-          "reason_nl": "Signaal gedetecteerd rond ai. Actueel signaal. Technologiehoek."
-        },
-        {
-          "source": "Google News - technologies agroalimentaires",
-          "feedUrl": "https://news.google.com/rss/search?q=%28%22technologie+agroalimentaire%22+OR+%22transformation+alimentaire%22+OR+%22fermentation+de+precision%22+OR+%22ingredients+innovants%22%29&hl=fr&gl=FR&ceid=FR:fr",
-          "title": "Le Canada annonce plus de 142 millions de dollars pour la transformation alimentaire - Traders Union",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOakdSODcwVnprNXUwNVpxMmk1VTdEa2VCRFFOT2V4WEpNM1VIY2tLLXN2TjUxZC1BcXo0dDBCUWFhNU5ROEFfSEpSOHh3TWNkR2ZnY0hFel9rOHF5VktBNkZEZW5zMUE4SFB6VjlmZU9qQUJRZERGbW1OYkxQOEpDYlplWWljTE1JMGkxVnA1OE1UenZU?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 20:25:52 GMT",
-          "description": "Le Canada annonce plus de 142 millions de dollars pour la transformation alimentaire Traders Union",
-          "category": "tech",
-          "score": 64,
-          "matchedKeywords": [
-            "ai"
-          ],
-          "reason": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
-          "reason_fr": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
-          "reason_en": "Signal detected around ai. Hot item. Technology angle.",
-          "reason_nl": "Signaal gedetecteerd rond ai. Actueel signaal. Technologiehoek."
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle technologie.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle technologie.",
+          "reason_en": "Recent signal found in specialist sources. Hot item. Technology angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Technologiehoek."
         },
         {
           "source": "Google News - technologies agroalimentaires",
@@ -592,6 +520,40 @@
           "reason_nl": "Signaal gedetecteerd rond ia. Actueel signaal. Technologiehoek."
         },
         {
+          "source": "Google News - technologies agroalimentaires",
+          "feedUrl": "https://news.google.com/rss/search?q=%28%22technologie+agroalimentaire%22+OR+%22transformation+alimentaire%22+OR+%22fermentation+de+precision%22+OR+%22ingredients+innovants%22%29&hl=fr&gl=FR&ceid=FR:fr",
+          "title": "PrairiesCan lance le Fonds regional d'innovation pour la transformation alimentaire en Alberta, en Saskatchewan et au Manitoba - Les Affaires",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUkVla3c0SHl6bnpGc0dLa3FGa2gxZVB2YmJpZ1RDWVd4cUp2ZzN5UVdrcXA3cHBkZi1DQkNiMTA4YUloYkJjVWw1N0RnNE04RlB2dFc0U3lOLU5acU01MHNZcWtOTWhFQ00yV3dNTkFXODVfMFNscDU5NW52RWsyQ2RTTkVTM1lJNU1xdS1rTFBDeWxOUFJsMlNjZElrc3Nqc0xvVlVYc040NUVGS1pta2tPeFF1aDdZVkxWZ0toWXdzcjhfem91V2MxMFlCMHVRblZGc01YblRqamNYd0RONzhlY2daN1A4NFBBRUR6OTRYMkZpX2pXX0lUZkxDbGhqVWZJSA?oc=5",
+          "pubDate": "Mon, 14 Dec 2026 22:57:39 GMT",
+          "description": "PrairiesCan lance le Fonds regional d'innovation pour la transformation alimentaire en Alberta, en Saskatchewan et au Manitoba Les Affaires",
+          "category": "tech",
+          "score": 62,
+          "matchedKeywords": [
+            "ai"
+          ],
+          "reason": "Signal detecte autour de ai. A suivre dans la duree. Angle technologie.",
+          "reason_fr": "Signal detecte autour de ai. A suivre dans la duree. Angle technologie.",
+          "reason_en": "Signal detected around ai. Worth tracking over time. Technology angle.",
+          "reason_nl": "Signaal gedetecteerd rond ai. Op te volgen in de tijd. Technologiehoek."
+        },
+        {
+          "source": "Google News - technologies agroalimentaires",
+          "feedUrl": "https://news.google.com/rss/search?q=%28%22technologie+agroalimentaire%22+OR+%22transformation+alimentaire%22+OR+%22fermentation+de+precision%22+OR+%22ingredients+innovants%22%29&hl=fr&gl=FR&ceid=FR:fr",
+          "title": "Fonds régional d’innovation pour la transformation alimentaire en Colombie-Britannique - Canada.ca",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRktYU3NfeF9GTndCZ0xrMkdtTXJjWXltRXM5YTFOcWtyQmZRbk15X1NXcURiOEFkb1JIZVZwVDJuVmljUndQUlBDSDMxOWNYdUNXbmhNYm9SelMtVUZEZWFBNGE0dDVxeHlNcVpCcnNZTTlEalJIUjFkSFRVdm02am5fX1dNQzBreFY0MW91Rnl6bjNLSU1ueS1wcm5ua1BXQ1FtemJ3VzBDTWU5LUtpYVBaekZ6QzZSTFY0dHJVYkNRRlNCQUY1SkJhTzlFNVBXTGhvYUxGbHVDV21jSXZj?oc=5",
+          "pubDate": "Mon, 14 Dec 2026 18:24:23 GMT",
+          "description": "Fonds régional d’innovation pour la transformation alimentaire en Colombie-Britannique Canada.ca",
+          "category": "tech",
+          "score": 62,
+          "matchedKeywords": [
+            "ai"
+          ],
+          "reason": "Signal detecte autour de ai. A suivre dans la duree. Angle technologie.",
+          "reason_fr": "Signal detecte autour de ai. A suivre dans la duree. Angle technologie.",
+          "reason_en": "Signal detected around ai. Worth tracking over time. Technology angle.",
+          "reason_nl": "Signaal gedetecteerd rond ai. Op te volgen in de tijd. Technologiehoek."
+        },
+        {
           "source": "AgFunderNews",
           "feedUrl": "https://www.agfundernews.com/feed",
           "title": "Exclusive: ENOUGH Food weighs future of mycoprotein plant as production challenges force rethink",
@@ -661,6 +623,41 @@
           "reason_fr": "Signal detecte autour de ai, technology. A suivre dans la duree. Angle technologie.",
           "reason_en": "Signal detected around ai, technology. Worth tracking over time. Technology angle.",
           "reason_nl": "Signaal gedetecteerd rond ai, technology. Op te volgen in de tijd. Technologiehoek."
+        },
+        {
+          "source": "AgFunderNews",
+          "feedUrl": "https://www.agfundernews.com/feed",
+          "title": "Guest article: Why innovation in soil health won’t scale until farmers can see fast, reliable financial returns",
+          "link": "https://agfundernews.com/guest-article-why-innovation-in-soil-health-wont-scale-until-farmers-can-see-fast-reliable-financial-returns",
+          "pubDate": "Fri, 04 Dec 2026 11:00:21 +0000",
+          "description": "\"The sooner we can translate the latest advances in soil science into increased farm profitability, the sooner we can accelerate adoption of practices that help preserve soils for future generations,\" says Charles Smith at IMIO. The post Guest article: Why innovation in soil health won’t scale until farmers can see fast, reliable financial returns appeared first on AgFunderNews .",
+          "category": "tech",
+          "score": 60,
+          "matchedKeywords": [
+            "ia"
+          ],
+          "reason": "Signal detecte autour de ia. A suivre dans la duree. Angle technologie.",
+          "reason_fr": "Signal detecte autour de ia. A suivre dans la duree. Angle technologie.",
+          "reason_en": "Signal detected around ia. Worth tracking over time. Technology angle.",
+          "reason_nl": "Signaal gedetecteerd rond ia. Op te volgen in de tijd. Technologiehoek."
+        },
+        {
+          "source": "AgFunderNews",
+          "feedUrl": "https://www.agfundernews.com/feed",
+          "title": "AgriFood Signals: SenseNet lands $43m for wildfire detection, TASTED raises $6.5m, IKEA fights food loss",
+          "link": "https://agfundernews.com/agrifood-signals-sensenet-lands-43m-for-wildfire-detection-tasted-raises-6-5m-ikea-fights-food-loss",
+          "pubDate": "Thu, 26 Nov 2026 14:00:34 +0000",
+          "description": "Plus: Nestlé doubles down on AI, robotics. The post AgriFood Signals: SenseNet lands $43m for wildfire detection, TASTED raises $6.5m, IKEA fights food loss appeared first on AgFunderNews .",
+          "category": "tech",
+          "score": 59,
+          "matchedKeywords": [
+            "robotics",
+            "ai"
+          ],
+          "reason": "Signal detecte autour de robotics, ai. A suivre dans la duree. Angle technologie.",
+          "reason_fr": "Signal detecte autour de robotics, ai. A suivre dans la duree. Angle technologie.",
+          "reason_en": "Signal detected around robotics, ai. Worth tracking over time. Technology angle.",
+          "reason_nl": "Signaal gedetecteerd rond robotics, ai. Op te volgen in de tijd. Technologiehoek."
         }
       ]
     },
@@ -726,6 +723,21 @@
         {
           "source": "Food Dive",
           "feedUrl": "https://www.fooddive.com/feeds/news/",
+          "title": "Del Monte appoints 20-year insider as CEO",
+          "link": "https://www.fooddive.com/news/del-monte-appoints-20-year-insider-as-ceo/886314/",
+          "pubDate": "Mon, 21 Dec 2026 10:00:00 -0500",
+          "description": "Mohammed Abbas, who has held multiple senior roles at the produce company, will take over the top job from Mohammad Abu-Ghazaleh on Jan. 4.",
+          "category": "trends",
+          "score": 64,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle tendances sensorielles.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle tendances sensorielles.",
+          "reason_en": "Recent signal found in specialist sources. Hot item. Sensory trend angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Sensorische trendhoek."
+        },
+        {
+          "source": "Food Dive",
+          "feedUrl": "https://www.fooddive.com/feeds/news/",
           "title": "General Mills names new CMO as lines between culture, commerce blur",
           "link": "https://www.fooddive.com/news/general-mills-names-new-cmo-as-lines-between-culture-commerce-blur/877374/",
           "pubDate": "Wed, 16 Dec 2026 09:44:00 -0500",
@@ -745,21 +757,6 @@
           "link": "https://www.fooddive.com/news/pepsico-hydration-powder-propel-gatorade/885944/",
           "pubDate": "Wed, 16 Dec 2026 09:37:00 -0500",
           "description": "Offerings from Gatorade Zero and Propel are seeing sales pop as consumers demand more convenience, portability and functional benefits from their drinks.",
-          "category": "trends",
-          "score": 58,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle tendances sensorielles.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle tendances sensorielles.",
-          "reason_en": "Recent signal found in specialist sources. Hot item. Sensory trend angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Sensorische trendhoek."
-        },
-        {
-          "source": "Food Dive",
-          "feedUrl": "https://www.fooddive.com/feeds/news/",
-          "title": "Del Monte to cut 3,000 jobs as it consolidates its banana footprint",
-          "link": "https://www.fooddive.com/news/Del-monte-closures-jobs-input-costs-bananas-costa-rica/886015/",
-          "pubDate": "Wed, 16 Dec 2026 09:26:22 -0500",
-          "description": "The fresh produce company is closing 11 farms in Costa Rica, as production expenses far exceed grocery store prices for the fruit.",
           "category": "trends",
           "score": 58,
           "matchedKeywords": [],
@@ -819,7 +816,7 @@
           "title": "Beyond Meat ousts CEO and cuts 7% of workforce",
           "link": "https://www.fooddive.com/news/beyond-meat-ceo-founder-exit-corporate-layoffs/886358/",
           "pubDate": "Fri, 18 Dec 2026 15:42:00 -0500",
-          "description": "The plant-based company's board said new leadership is needed as financial performance has \"not met expectations.\"",
+          "description": "The plant-based company’s board said new leadership is needed as financial performance has “not met expectations.”",
           "category": "trends",
           "score": 58,
           "matchedKeywords": [],
@@ -950,6 +947,24 @@
         {
           "source": "Food Safety - Regulatory",
           "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
+          "title": "EFSA: Alternatives to Single-Use Plastic Produce Packaging Can Offer Comparable Food Safety Protection",
+          "link": "https://www.food-safety.com/articles/12131-efsa-alternatives-to-single-use-plastic-produce-packaging-can-offer-comparable-food-safety-protection",
+          "pubDate": "Mon, 21 Dec 2026 10:41:30 -0500",
+          "description": "In an opinion to inform possible EU Packaging and Packaging Waste Regulation exemptions, EFSA determined that well-designed alternative packaging, such as paper, cardboard, or molded pulp, can provide similar microbial safety and cross-contamination protection to plastic packaging.",
+          "category": "aroma",
+          "score": 85,
+          "matchedKeywords": [
+            "regulation",
+            "efsa"
+          ],
+          "reason": "Signal detecte autour de regulation, efsa. Actualite chaude. Angle regulation aromatique.",
+          "reason_fr": "Signal detecte autour de regulation, efsa. Actualite chaude. Angle regulation aromatique.",
+          "reason_en": "Signal detected around regulation, efsa. Hot item. Flavour regulation angle.",
+          "reason_nl": "Signaal gedetecteerd rond regulation, efsa. Actueel signaal. Aromareguleringhoek."
+        },
+        {
+          "source": "Food Safety - Regulatory",
+          "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
           "title": "Knowledge Gaps About Microplastics Hinder Regulation in Food, Drinking Water, Reports U.S. Government Accountability Office",
           "link": "https://www.food-safety.com/articles/12115-knowledge-gaps-about-microplastics-hinder-regulation-in-food-drinking-water-reports-us-government-accountability-office",
           "pubDate": "Thu, 17 Dec 2026 05:00:00 -0500",
@@ -985,10 +1000,61 @@
         {
           "source": "Food Safety - Regulatory",
           "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
+          "title": "New York Enacts Law Standardizing ‘Best By’ Dates on Food; Bans ‘Sell By’",
+          "link": "https://www.food-safety.com/articles/12137-new-york-enacts-law-standardizing-best-by-dates-on-food-bans-sell-by",
+          "pubDate": "Mon, 21 Dec 2026 16:03:08 -0500",
+          "description": "Signed into law on December 19, the Food Safety and Quality Date Labeling Act standardizes food safety and quality date labeling requirements for foods sold in the state.",
+          "category": "aroma",
+          "score": 74,
+          "matchedKeywords": [
+            "ban"
+          ],
+          "reason": "Signal detecte autour de ban. Actualite chaude. Angle regulation aromatique.",
+          "reason_fr": "Signal detecte autour de ban. Actualite chaude. Angle regulation aromatique.",
+          "reason_en": "Signal detected around ban. Hot item. Flavour regulation angle.",
+          "reason_nl": "Signaal gedetecteerd rond ban. Actueel signaal. Aromareguleringhoek."
+        },
+        {
+          "source": "Food Safety - Regulatory",
+          "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
+          "title": "Congress Passes Bill to Strengthen FDA Oversight of Infant Formula Safety, Require Pathogen Testing",
+          "link": "https://www.food-safety.com/articles/12133-congress-passes-bill-to-strengthen-fda-oversight-of-infant-formula-safety-require-pathogen-testing",
+          "pubDate": "Mon, 21 Dec 2026 11:36:20 -0500",
+          "description": "The bipartisan Protect Infant Formula from Contamination Act, meant to address vulnerabilities revealed by the infant formula shortage of 2022, now awaits President Trump’s signature into law.",
+          "category": "aroma",
+          "score": 74,
+          "matchedKeywords": [
+            "fda"
+          ],
+          "reason": "Signal detecte autour de fda. Actualite chaude. Angle regulation aromatique.",
+          "reason_fr": "Signal detecte autour de fda. Actualite chaude. Angle regulation aromatique.",
+          "reason_en": "Signal detected around fda. Hot item. Flavour regulation angle.",
+          "reason_nl": "Signaal gedetecteerd rond fda. Actueel signaal. Aromareguleringhoek."
+        },
+        {
+          "source": "Food Safety - Regulatory",
+          "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
+          "title": "FDA Revokes Standards of Identity for 12 Dairy Products",
+          "link": "https://www.food-safety.com/articles/12132-fda-revokes-standards-of-identity-for-12-dairy-products",
+          "pubDate": "Mon, 21 Dec 2026 10:59:42 -0500",
+          "description": "FDA has revoked the Standards of Identity (SOIs) for 12 dairy products after concluding they are “obsolete and unnecessary.” The final rule will become effective on February 16, 2027.",
+          "category": "aroma",
+          "score": 74,
+          "matchedKeywords": [
+            "fda"
+          ],
+          "reason": "Signal detecte autour de fda. Actualite chaude. Angle regulation aromatique.",
+          "reason_fr": "Signal detecte autour de fda. Actualite chaude. Angle regulation aromatique.",
+          "reason_en": "Signal detected around fda. Hot item. Flavour regulation angle.",
+          "reason_nl": "Signaal gedetecteerd rond fda. Actueel signaal. Aromareguleringhoek."
+        },
+        {
+          "source": "Food Safety - Regulatory",
+          "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
           "title": "FDA, CDC Find 20 Percent of Illnesses in Three Produce-Related Salmonella Outbreaks Happened After Recalls",
           "link": "https://www.food-safety.com/articles/12121-fda-cdc-find-20-percent-of-illnesses-in-three-produce-related-salmonella-outbreaks-happened-after-recalls",
           "pubDate": "Mon, 21 Dec 2026 05:00:00 -0500",
-          "description": "A new study by FDA and CDC researchers analyzing three \"long-tail\" Salmonella outbreaks linked to produce has identified several factors that may contribute to the continuation of foodborne illness outbreaks after implicated products have been recalled.",
+          "description": "A new study by FDA and CDC researchers analyzing three \"long-tail\" Salmonella outbreaks linked to produce has identified several factors that may contribute to the continuation of illnesses after implicated products have been recalled.",
           "category": "aroma",
           "score": 74,
           "matchedKeywords": [
@@ -1071,19 +1137,47 @@
         {
           "source": "Food Safety - Regulatory",
           "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
-          "title": "U.S. Sales of Medically Important Antibiotics for Use in Food-Producing Animals Continue to Fall",
-          "link": "https://www.food-safety.com/articles/12099-us-sales-of-medically-important-antibiotics-for-use-in-food-producing-animals-continue-to-fall",
-          "pubDate": "Mon, 14 Dec 2026 13:10:23 -0500",
-          "description": "Sales fell by 4 percent from 2024 to 2025, and by 19 percent from 2016, according to FDA. The excessive use of antibiotics in farmed animals is an important source of antimicrobial resistance (AMR) in foodborne pathogens.",
+          "title": "New York Enacts Baby Food and Infant Formula Safety Law",
+          "link": "https://www.food-safety.com/articles/12138-new-york-enacts-baby-food-and-infant-formula-safety-law",
+          "pubDate": "Tue, 22 Dec 2026 05:35:00 -0500",
+          "description": "The act requires manufacturers of baby foods and infant formula sold in the state to test products for toxic heavy metals and publicly disclose the results. Foods exceeding limits set by the state will be prohibited from entering the market.",
           "category": "aroma",
-          "score": 63,
-          "matchedKeywords": [
-            "fda"
-          ],
-          "reason": "Signal detecte autour de fda. Actualite chaude. Angle regulation aromatique.",
-          "reason_fr": "Signal detecte autour de fda. Actualite chaude. Angle regulation aromatique.",
-          "reason_en": "Signal detected around fda. Hot item. Flavour regulation angle.",
-          "reason_nl": "Signaal gedetecteerd rond fda. Actueel signaal. Aromareguleringhoek."
+          "score": 64,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle regulation aromatique.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle regulation aromatique.",
+          "reason_en": "Recent signal found in specialist sources. Hot item. Flavour regulation angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Aromareguleringhoek."
+        },
+        {
+          "source": "Food Safety - Regulatory",
+          "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
+          "title": "Experts Call for Distinguishing Processing from Formulation in Food Classification Systems, ‘Ultra-Processed’ Discourse",
+          "link": "https://www.food-safety.com/articles/12139-experts-call-for-distinguishing-processing-from-formulation-in-food-classification-systems-ultra-processed-discourse",
+          "pubDate": "Tue, 22 Dec 2026 05:15:00 -0500",
+          "description": "Coinciding with the recent proposal of a federal ultra-processed foods (UPFs) definition in the U.S., an expert roundtable convened by the Institute for the Advancement of Food and Nutrition Sciences (IAFNS) identified the limitations of such food classification systems.",
+          "category": "aroma",
+          "score": 64,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle regulation aromatique.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle regulation aromatique.",
+          "reason_en": "Recent signal found in specialist sources. Hot item. Flavour regulation angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Aromareguleringhoek."
+        },
+        {
+          "source": "Food Safety - Regulatory",
+          "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
+          "title": "Salmonella, E. coli Can Survive on Dried Apples for Up to Two Years, Study Finds",
+          "link": "https://www.food-safety.com/articles/12119-salmonella-e-coli-can-survive-on-dried-apples-for-up-to-two-years-study-finds",
+          "pubDate": "Tue, 22 Dec 2026 05:00:00 -0500",
+          "description": "Notably, refrigerated storage prolonged pathogen survival compared to room-temperature storage. The findings suggest that pathogens that survive drying or are introduced through post-processing contamination may remain viable throughout a product's shelf life.",
+          "category": "aroma",
+          "score": 64,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle regulation aromatique.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle regulation aromatique.",
+          "reason_en": "Recent signal found in specialist sources. Hot item. Flavour regulation angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Aromareguleringhoek."
         },
         {
           "source": "Food Safety - Regulatory",
@@ -1135,55 +1229,10 @@
         {
           "source": "Food Safety - Regulatory",
           "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
-          "title": "EU Agencies Link Antibiotic Use in Poultry to Drug-Resistant Campylobacter Infections in Humans",
-          "link": "https://www.food-safety.com/articles/12100-eu-agencies-link-antibiotic-use-in-poultry-to-drug-resistant-campylobacter-infections-in-humans",
-          "pubDate": "Tue, 15 Dec 2026 05:00:00 -0500",
-          "description": "The fifth European antimicrobial consumption and resistance report, based on EU/EEA surveillance and monitoring data, described antimicrobial use trends in food-producing animals and identified associations between antimicrobial consumption and antimicrobial resistance (AMR) in humans and animals.",
-          "category": "aroma",
-          "score": 58,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle regulation aromatique.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle regulation aromatique.",
-          "reason_en": "Recent signal found in specialist sources. Hot item. Flavour regulation angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Aromareguleringhoek."
-        },
-        {
-          "source": "Food Safety - Regulatory",
-          "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
-          "title": "Food Safety Five Ep. 40: New Research on Microbial Contamination and Control Across the Food Supply",
-          "link": "https://www.food-safety.com/articles/12095-food-safety-five-ep-40-new-research-on-microbial-contamination-and-control-across-the-food-supply",
-          "pubDate": "Tue, 15 Dec 2026 02:30:00 -0500",
-          "description": "This episode explores four new studies covering B. cereus persistence in bakery processing environments, changing seasonal Salmonella contamination patterns in meat and poultry, leafy greens’ exposure to livestock runoff, and the efficacy of UV radiation and heat treatment against Clostridium in honey.",
-          "category": "aroma",
-          "score": 58,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle regulation aromatique.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle regulation aromatique.",
-          "reason_en": "Recent signal found in specialist sources. Hot item. Flavour regulation angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Aromareguleringhoek."
-        },
-        {
-          "source": "Food Safety - Regulatory",
-          "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
           "title": "Researchers Investigate Food Safety Risks of Animal-Based Soil Amendments in Leafy Greens Production",
           "link": "https://www.food-safety.com/articles/12117-researchers-investigate-food-safety-risks-of-animal-based-soil-amendments-in-leafy-greens-production",
           "pubDate": "Thu, 17 Dec 2026 12:37:26 -0500",
           "description": "A Center for Produce Safety-funded project is investigating how the use, storage, and application of biological soil amendments of animal origin (BSAAO) may influence foodborne pathogen contamination risks in leafy greens production.",
-          "category": "aroma",
-          "score": 58,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle regulation aromatique.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle regulation aromatique.",
-          "reason_en": "Recent signal found in specialist sources. Hot item. Flavour regulation angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Aromareguleringhoek."
-        },
-        {
-          "source": "Food Safety - Regulatory",
-          "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
-          "title": "Inspection Records Reveal Sanitation Violations at Taylor Farms Mexico Facility Behind Lettuce Cyclospora Outbreak",
-          "link": "https://www.food-safety.com/articles/12098-inspection-records-reveal-sanitation-violations-at-taylor-farms-mexico-facility-behind-lettuce-cyclospora-outbreak",
-          "pubDate": "Mon, 14 Dec 2026 10:53:31 -0500",
-          "description": "Several “major” sanitation violations were observed at the Taylor Farms de Mexico processing facility linked to this summer’s historically large cyclosporiasis outbreak, inspection records obtained and analyzed by The Washington Post.",
           "category": "aroma",
           "score": 58,
           "matchedKeywords": [],
@@ -1260,12 +1309,12 @@
         {
           "source": "Food Safety - Regulatory",
           "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
-          "title": "First-of-its-Kind Census Reveals How Many State, Local Food Retail Inspector Workforces are FDA-Aligned",
-          "link": "https://www.food-safety.com/articles/12073-first-of-its-kind-census-reveals-how-many-state-local-food-retail-inspector-workforces-are-fda-aligned",
-          "pubDate": "Fri, 04 Dec 2026 05:00:00 -0500",
-          "description": "Jurisdictions regulating 70 percent of U.S. food retail establishments have adopted FDA-guided food inspection workforce standardization procedures, according to the first-ever national Retail Food Regulatory Workforce Standardization Census, which was conducted by the National Environmental Health Association (NEHA).",
+          "title": "U.S. Sales of Medically Important Antibiotics for Use in Food-Producing Animals Continue to Fall",
+          "link": "https://www.food-safety.com/articles/12099-us-sales-of-medically-important-antibiotics-for-use-in-food-producing-animals-continue-to-fall",
+          "pubDate": "Mon, 14 Dec 2026 13:10:23 -0500",
+          "description": "Sales fell by 4 percent from 2024 to 2025, and by 19 percent from 2016, according to FDA. The excessive use of antibiotics in farmed animals is an important source of antimicrobial resistance (AMR) in foodborne pathogens.",
           "category": "aroma",
-          "score": 54,
+          "score": 55,
           "matchedKeywords": [
             "fda"
           ],
@@ -1273,6 +1322,36 @@
           "reason_fr": "Signal detecte autour de fda. A suivre dans la duree. Angle regulation aromatique.",
           "reason_en": "Signal detected around fda. Worth tracking over time. Flavour regulation angle.",
           "reason_nl": "Signaal gedetecteerd rond fda. Op te volgen in de tijd. Aromareguleringhoek."
+        },
+        {
+          "source": "Food Safety - Regulatory",
+          "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
+          "title": "EU Agencies Link Antibiotic Use in Poultry to Drug-Resistant Campylobacter Infections in Humans",
+          "link": "https://www.food-safety.com/articles/12100-eu-agencies-link-antibiotic-use-in-poultry-to-drug-resistant-campylobacter-infections-in-humans",
+          "pubDate": "Tue, 15 Dec 2026 05:00:00 -0500",
+          "description": "The fifth European antimicrobial consumption and resistance report, based on EU/EEA surveillance and monitoring data, described antimicrobial use trends in food-producing animals and identified associations between antimicrobial consumption and antimicrobial resistance (AMR) in humans and animals.",
+          "category": "aroma",
+          "score": 50,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. A suivre dans la duree. Angle regulation aromatique.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. A suivre dans la duree. Angle regulation aromatique.",
+          "reason_en": "Recent signal found in specialist sources. Worth tracking over time. Flavour regulation angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Op te volgen in de tijd. Aromareguleringhoek."
+        },
+        {
+          "source": "Food Safety - Regulatory",
+          "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
+          "title": "Food Safety Five Ep. 40: New Research on Microbial Contamination and Control Across the Food Supply",
+          "link": "https://www.food-safety.com/articles/12095-food-safety-five-ep-40-new-research-on-microbial-contamination-and-control-across-the-food-supply",
+          "pubDate": "Tue, 15 Dec 2026 02:30:00 -0500",
+          "description": "This episode explores four new studies covering B. cereus persistence in bakery processing environments, changing seasonal Salmonella contamination patterns in meat and poultry, leafy greens’ exposure to livestock runoff, and the efficacy of UV radiation and heat treatment against Clostridium in honey.",
+          "category": "aroma",
+          "score": 50,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. A suivre dans la duree. Angle regulation aromatique.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. A suivre dans la duree. Angle regulation aromatique.",
+          "reason_en": "Recent signal found in specialist sources. Worth tracking over time. Flavour regulation angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Op te volgen in de tijd. Aromareguleringhoek."
         },
         {
           "source": "Food Safety - Regulatory",
@@ -1337,10 +1416,10 @@
         {
           "source": "Food Safety - Regulatory",
           "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
-          "title": "Ireland Food Safety Authority Assessment Supports Adoption of National Food Hygiene Rating Scheme",
-          "link": "https://www.food-safety.com/articles/12078-ireland-food-safety-authority-assessment-supports-adoption-of-national-food-hygiene-rating-scheme",
-          "pubDate": "Mon, 07 Dec 2026 13:52:14 -0500",
-          "description": "The Food Safety Authority of Ireland (FSAI) Scientific Committee supported the adoption of a food hygiene rating scheme (FHRS) in Ireland, based on the findings of an evidence-based assessment of FHRSs implemented in other jurisdictions.",
+          "title": "Inspection Records Reveal Sanitation Violations at Taylor Farms Mexico Facility Behind Lettuce Cyclospora Outbreak",
+          "link": "https://www.food-safety.com/articles/12098-inspection-records-reveal-sanitation-violations-at-taylor-farms-mexico-facility-behind-lettuce-cyclospora-outbreak",
+          "pubDate": "Mon, 14 Dec 2026 10:53:31 -0500",
+          "description": "Several “major” sanitation violations were observed at the Taylor Farms de Mexico processing facility linked to this summer’s historically large cyclosporiasis outbreak, inspection records obtained and analyzed by The Washington Post.",
           "category": "aroma",
           "score": 50,
           "matchedKeywords": [],
@@ -1363,23 +1442,6 @@
           "reason_fr": "Signal recent repere dans les sources specialisees. A suivre dans la duree. Angle regulation aromatique.",
           "reason_en": "Recent signal found in specialist sources. Worth tracking over time. Flavour regulation angle.",
           "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Op te volgen in de tijd. Aromareguleringhoek."
-        },
-        {
-          "source": "Food Safety - Regulatory",
-          "feedUrl": "https://www.food-safety.com/rss/topic/296-regulatory",
-          "title": "Much of U.S. Food Supply Could be Considered ‘Ultra-Processed’ Under Newly Proposed Federal Definition",
-          "link": "https://www.food-safety.com/articles/12070-much-of-us-food-supply-could-be-considered-ultra-processed-under-newly-proposed-federal-definition",
-          "pubDate": "Wed, 02 Dec 2026 17:59:20 -0500",
-          "description": "The definition, which covers foods formulated with certain additives and preservatives, captures more than 70 percent of the nation's food supply. Defining UPFs is intended to facilitate research on the health effects of ingredients and processing, per USDA.",
-          "category": "aroma",
-          "score": 49,
-          "matchedKeywords": [
-            "additive"
-          ],
-          "reason": "Signal detecte autour de additive. A suivre dans la duree. Angle regulation aromatique.",
-          "reason_fr": "Signal detecte autour de additive. A suivre dans la duree. Angle regulation aromatique.",
-          "reason_en": "Signal detected around additive. Worth tracking over time. Flavour regulation angle.",
-          "reason_nl": "Signaal gedetecteerd rond additive. Op te volgen in de tijd. Aromareguleringhoek."
         },
         {
           "source": "Google News - regulation aromes",
@@ -1463,74 +1525,6 @@
           "reason_fr": "Signal detecte autour de additif. A suivre dans la duree. Angle regulation aromatique.",
           "reason_en": "Signal detected around additif. Worth tracking over time. Flavour regulation angle.",
           "reason_nl": "Signaal gedetecteerd rond additif. Op te volgen in de tijd. Aromareguleringhoek."
-        },
-        {
-          "source": "Google News - regulation aromes",
-          "feedUrl": "https://news.google.com/rss/search?q=%28%22reglementation+aromes%22+OR+%22substances+aromatisantes%22+OR+%22additifs+alimentaires%22+OR+EFSA%29+arome&hl=fr&gl=FR&ceid=FR:fr",
-          "title": "Additifs alimentaires - Les USA interdisent plusieurs colorants nocifs - Que Choisir",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUUNjMWV4ZERmajBzSHRBNXJvSkNtcldWbXBKa216Q2lrVHQ4TEM0d01lN3dacUlaNkZJbDd4MFVCZ2wwWW9ZSW45Y0VhVzVtbl9KVHY4M0d1MEpMRFEtLVR5VUx6UEpVdHpHcUpTcVNHZ0JfX3ptSWJyb3NQTFFmVjgzTExkN1BUOExjRmxJdUFFQ2NDLTVNZFBpQ3dwS0I5aXJOenphZUh2YngzMmQzNU5aWU4?oc=5",
-          "pubDate": "Thu, 24 Jul 2025 07:00:00 GMT",
-          "description": "Additifs alimentaires - Les USA interdisent plusieurs colorants nocifs Que Choisir",
-          "category": "aroma",
-          "score": 46,
-          "matchedKeywords": [
-            "additif"
-          ],
-          "reason": "Signal detecte autour de additif. A suivre dans la duree. Angle regulation aromatique.",
-          "reason_fr": "Signal detecte autour de additif. A suivre dans la duree. Angle regulation aromatique.",
-          "reason_en": "Signal detected around additif. Worth tracking over time. Flavour regulation angle.",
-          "reason_nl": "Signaal gedetecteerd rond additif. Op te volgen in de tijd. Aromareguleringhoek."
-        },
-        {
-          "source": "Google News - regulation aromes",
-          "feedUrl": "https://news.google.com/rss/search?q=%28%22reglementation+aromes%22+OR+%22substances+aromatisantes%22+OR+%22additifs+alimentaires%22+OR+EFSA%29+arome&hl=fr&gl=FR&ceid=FR:fr",
-          "title": "Arômes de fumée - EFSA",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXQjk3U1hLb0Q2XzRId3hRMHhFY1ZMTXNfdEFuT2t2dXZWUjdPZktvbDNhSzAxSTVrMWVjRGdLbFh3T2tBczFhR3l6cWY0bWV3V2dLSXIxTlJDeUNnYlR2TUR6dFpSMHdhdkJJdA?oc=5",
-          "pubDate": "Thu, 16 Nov 2023 08:00:00 GMT",
-          "description": "Arômes de fumée EFSA",
-          "category": "aroma",
-          "score": 46,
-          "matchedKeywords": [
-            "efsa"
-          ],
-          "reason": "Signal detecte autour de efsa. A suivre dans la duree. Angle regulation aromatique.",
-          "reason_fr": "Signal detecte autour de efsa. A suivre dans la duree. Angle regulation aromatique.",
-          "reason_en": "Signal detected around efsa. Worth tracking over time. Flavour regulation angle.",
-          "reason_nl": "Signaal gedetecteerd rond efsa. Op te volgen in de tijd. Aromareguleringhoek."
-        },
-        {
-          "source": "Google News - regulation aromes",
-          "feedUrl": "https://news.google.com/rss/search?q=%28%22reglementation+aromes%22+OR+%22substances+aromatisantes%22+OR+%22additifs+alimentaires%22+OR+EFSA%29+arome&hl=fr&gl=FR&ceid=FR:fr",
-          "title": "Arômes de fumée : Questions et réponses avec Wim Mennes, président du groupe de travail de l'EFSA sur les substances aromatisantes - EFSA",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR1RtOUtjUGJudFM2eFdJVlZNZDhFc1ZkTkp6Y3NYMGpTcVBGT0x5dE1yV1k5WGVKOE0ybGxlbWY3V2VuQ1RjQTFKLTNoOUJVSTVCMGVDNGhOekhsR0dOYzAtQ05STDFicTdMN3B5R0xCM3VZWEo5S05iMmlzaTVLaTBNeG5sLTJRUUpwTHZWZGlyVndQZWJaY2ptQWhHbnB5ZVJocS1fbw?oc=5",
-          "pubDate": "Thu, 16 Nov 2023 08:00:00 GMT",
-          "description": "Arômes de fumée : Questions et réponses avec Wim Mennes, président du groupe de travail de l'EFSA sur les substances aromatisantes EFSA",
-          "category": "aroma",
-          "score": 46,
-          "matchedKeywords": [
-            "efsa"
-          ],
-          "reason": "Signal detecte autour de efsa. A suivre dans la duree. Angle regulation aromatique.",
-          "reason_fr": "Signal detecte autour de efsa. A suivre dans la duree. Angle regulation aromatique.",
-          "reason_en": "Signal detected around efsa. Worth tracking over time. Flavour regulation angle.",
-          "reason_nl": "Signaal gedetecteerd rond efsa. Op te volgen in de tijd. Aromareguleringhoek."
-        },
-        {
-          "source": "Google News - regulation aromes",
-          "feedUrl": "https://news.google.com/rss/search?q=%28%22reglementation+aromes%22+OR+%22substances+aromatisantes%22+OR+%22additifs+alimentaires%22+OR+EFSA%29+arome&hl=fr&gl=FR&ceid=FR:fr",
-          "title": "Additif alimentaire : le E415 serait capable de modifier notre microbiote intestinal - Doctissimo",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQSjdWRnlZMWc4aHdlRFBvb2hWQW9GT0REeTU4bjRKY2hzWWJ0Vk9WXzdXZDhrMG9MMUF5Q3pKd0ItZUxHMlloLU1Tb1RMeHpubXdNRUJ0djhacXFkNGZRWERyT2tKWE40X2hjNEJwZTNCU055YlpUNVFIdWU1eWtjR21CNE9xdUhIeWJDQzRlVzBiUlE5amVURWtLUkRNLVF1VFRzVG8tMVlIcXZnLUFBbTl3UThzTDlWRUZ2YTcwczZYM253aXJseDlkQkl0OHNCNExNZXI3QndTSDRuaUhQTHRzYkxhdno3ZEt6cEw4cklOejhtT3dIMG5Uc3dVa2cybmR3cjFSd3M?oc=5",
-          "pubDate": "Thu, 07 Apr 2022 07:00:00 GMT",
-          "description": "Additif alimentaire : le E415 serait capable de modifier notre microbiote intestinal Doctissimo",
-          "category": "aroma",
-          "score": 46,
-          "matchedKeywords": [
-            "additif"
-          ],
-          "reason": "Signal detecte autour de additif. A suivre dans la duree. Angle regulation aromatique.",
-          "reason_fr": "Signal detecte autour de additif. A suivre dans la duree. Angle regulation aromatique.",
-          "reason_en": "Signal detected around additif. Worth tracking over time. Flavour regulation angle.",
-          "reason_nl": "Signaal gedetecteerd rond additif. Op te volgen in de tijd. Aromareguleringhoek."
         }
       ]
     },
@@ -1601,6 +1595,21 @@
           "link": "https://www.fooddive.com/news/Kraft-heinz-innovation-snacking-workers-hiring-jell-o-frozen/877241/",
           "pubDate": "Thu, 17 Dec 2026 07:45:00 -0500",
           "description": "The food giant will have filled more than 400 positions as it looks to return to “the right level of investment behind the organization,” according to its North American president.",
+          "category": "ingredients",
+          "score": 64,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle ingredients.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle ingredients.",
+          "reason_en": "Recent signal found in specialist sources. Hot item. Ingredients angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Ingredientenhoek."
+        },
+        {
+          "source": "Food Dive",
+          "feedUrl": "https://www.fooddive.com/feeds/news/",
+          "title": "Del Monte appoints 20-year insider as CEO",
+          "link": "https://www.fooddive.com/news/del-monte-appoints-20-year-insider-as-ceo/886314/",
+          "pubDate": "Mon, 21 Dec 2026 10:00:00 -0500",
+          "description": "Mohammed Abbas, who has held multiple senior roles at the produce company, will take over the top job from Mohammad Abu-Ghazaleh on Jan. 4.",
           "category": "ingredients",
           "score": 64,
           "matchedKeywords": [],
@@ -1693,6 +1702,24 @@
           "reason_nl": "Signaal gedetecteerd rond ingredient, ingredients. Op te volgen in de tijd. Ingredientenhoek."
         },
         {
+          "source": "Google News - ingredient development",
+          "feedUrl": "https://news.google.com/rss/search?q=%28%22food+ingredients%22+OR+%22ingredient+innovation%22+OR+%22novel+food+ingredient%22+OR+%22alternative+protein+ingredients%22%29&hl=fr&gl=FR&ceid=FR:fr",
+          "title": "Palm Global Technologies Ltd a annulé l’acquisition d’Above Food Ingredients Inc. (NasdaqGM : ABVE) dans le cadre d’une opération de fusion inversée. - Zonebourse",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPekZsRG1hNUFrU3hnLUNQM3RiZG1fQkFCTnhKWVp1UWN2REdkYWtOTUZMaDBGdlBtVDlBMFFVbktUeURIaUtCM0Q3U2lBVUJ4ejBDWjV5dDh2aWlXdmUxSnR0WDFfOWg5NlBJNE9yUHo1ODhaakJteUp1a2kxS1ZhQ283SnVuclZIOF9BT0NfR19UTjlsT29vdHNXZFBSdmJlVWtaOXQ3NjNRT2VQVW1rdnhkYmJIaWNlRWoxNWVmUU92WmN3R1ZrZWV4akRtSEpLRDltekl1ZDVVaHZtWDFUMWUwU3hiTi1SdGcw?oc=5",
+          "pubDate": "Fri, 20 Nov 2026 08:00:00 GMT",
+          "description": "Palm Global Technologies Ltd a annulé l’acquisition d’Above Food Ingredients Inc. (NasdaqGM : ABVE) dans le cadre d’une opération de fusion inversée. Zonebourse",
+          "category": "ingredients",
+          "score": 62,
+          "matchedKeywords": [
+            "ingredient",
+            "ingredients"
+          ],
+          "reason": "Signal detecte autour de ingredient, ingredients. A suivre dans la duree. Angle ingredients.",
+          "reason_fr": "Signal detecte autour de ingredient, ingredients. A suivre dans la duree. Angle ingredients.",
+          "reason_en": "Signal detected around ingredient, ingredients. Worth tracking over time. Ingredients angle.",
+          "reason_nl": "Signaal gedetecteerd rond ingredient, ingredients. Op te volgen in de tijd. Ingredientenhoek."
+        },
+        {
           "source": "Food Dive",
           "feedUrl": "https://www.fooddive.com/feeds/news/",
           "title": "General Mills names new CMO as lines between culture, commerce blur",
@@ -1714,21 +1741,6 @@
           "link": "https://www.fooddive.com/news/pepsico-hydration-powder-propel-gatorade/885944/",
           "pubDate": "Wed, 16 Dec 2026 09:37:00 -0500",
           "description": "Offerings from Gatorade Zero and Propel are seeing sales pop as consumers demand more convenience, portability and functional benefits from their drinks.",
-          "category": "ingredients",
-          "score": 58,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle ingredients.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle ingredients.",
-          "reason_en": "Recent signal found in specialist sources. Hot item. Ingredients angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Ingredientenhoek."
-        },
-        {
-          "source": "Food Dive",
-          "feedUrl": "https://www.fooddive.com/feeds/news/",
-          "title": "Del Monte to cut 3,000 jobs as it consolidates its banana footprint",
-          "link": "https://www.fooddive.com/news/Del-monte-closures-jobs-input-costs-bananas-costa-rica/886015/",
-          "pubDate": "Wed, 16 Dec 2026 09:26:22 -0500",
-          "description": "The fresh produce company is closing 11 farms in Costa Rica, as production expenses far exceed grocery store prices for the fruit.",
           "category": "ingredients",
           "score": 58,
           "matchedKeywords": [],
@@ -1788,7 +1800,7 @@
           "title": "Beyond Meat ousts CEO and cuts 7% of workforce",
           "link": "https://www.fooddive.com/news/beyond-meat-ceo-founder-exit-corporate-layoffs/886358/",
           "pubDate": "Fri, 18 Dec 2026 15:42:00 -0500",
-          "description": "The plant-based company's board said new leadership is needed as financial performance has \"not met expectations.\"",
+          "description": "The plant-based company’s board said new leadership is needed as financial performance has “not met expectations.”",
           "category": "ingredients",
           "score": 58,
           "matchedKeywords": [],
@@ -1912,24 +1924,6 @@
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3JjUTlPNzc3aXlFMEJHeHh6WXRjSmZ6bFJEUG1nSzNnbERoVXlOOFdnb2s4VWRteElucnhrWWszN3BkWF9lTFdHMjFLbFd0el9ZSkhfbldBRzduMmRKbmZBdHZYUklCWUdDMEFXcUxQV2pqd3NFbFN5Q3NGb3E1SlVSaEYtVnFTc0NJYmw2MlB3bFgtbkEyM3d2TXE?oc=5",
           "pubDate": "Tue, 18 Nov 2025 08:00:00 GMT",
           "description": "Food Ingredients Europe : dernier départ pour Paris Process Alimentaire",
-          "category": "ingredients",
-          "score": 56,
-          "matchedKeywords": [
-            "ingredient",
-            "ingredients"
-          ],
-          "reason": "Signal detecte autour de ingredient, ingredients. A suivre dans la duree. Angle ingredients.",
-          "reason_fr": "Signal detecte autour de ingredient, ingredients. A suivre dans la duree. Angle ingredients.",
-          "reason_en": "Signal detected around ingredient, ingredients. Worth tracking over time. Ingredients angle.",
-          "reason_nl": "Signaal gedetecteerd rond ingredient, ingredients. Op te volgen in de tijd. Ingredientenhoek."
-        },
-        {
-          "source": "Google News - ingredient development",
-          "feedUrl": "https://news.google.com/rss/search?q=%28%22food+ingredients%22+OR+%22ingredient+innovation%22+OR+%22novel+food+ingredient%22+OR+%22alternative+protein+ingredients%22%29&hl=fr&gl=FR&ceid=FR:fr",
-          "title": "Food Ingredients Europe (FI Europe), Francfort, Francfort-sur-le-Main – 17 novembre 2026 - Unidivers",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa3Y4bmhMNl9Ob3FxdHhnOHdUbXVMZHFlREJ5OWtPSnZPa3BrTVJyYXltRTQ5NE9HTHRBb3VoYXdYQzMtVXV3d0Z4N1dNR0MtcmZ5dGxVVmxZUGp6NG1XMFlQbkdDSkppZkpjdUY1RUhzM1pBdlBkNExVRkg4V3V6cVpSRDdKSVpValRySURDbjNsNm5nVWhUSlpYaDY2N2xUb1ZtdEdIM1loUjJhQ2pVNnFmUXJGZw?oc=5",
-          "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT",
-          "description": "Food Ingredients Europe (FI Europe), Francfort, Francfort-sur-le-Main – 17 novembre 2026 Unidivers",
           "category": "ingredients",
           "score": 56,
           "matchedKeywords": [
@@ -2253,6 +2247,36 @@
           "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Strategische transactieshoek."
         },
         {
+          "source": "AgFunderNews",
+          "feedUrl": "https://www.agfundernews.com/feed",
+          "title": "🎥 The AgFunderNews festive roundtable: Food fights, virtual fences and the road to 2027",
+          "link": "https://agfundernews.com/%f0%9f%8e%a5-the-agfundernews-festive-roundtable-food-fights-virtual-fences-and-the-road-to-2027",
+          "pubDate": "Mon, 21 Dec 2026 11:00:03 +0000",
+          "description": "From Brooke Rollins' cultivated meat bombshell to Monarch Tractor's collapse, 2026 has been another rollercoaster ride for agrifoodtech. The post 🎥 The AgFunderNews festive roundtable: Food fights, virtual fences and the road to 2027 appeared first on AgFunderNews .",
+          "category": "ma",
+          "score": 64,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle operations strategiques.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle operations strategiques.",
+          "reason_en": "Recent signal found in specialist sources. Hot item. Strategic transactions angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Strategische transactieshoek."
+        },
+        {
+          "source": "Food Dive - Deals",
+          "feedUrl": "https://www.fooddive.com/feeds/news/",
+          "title": "Del Monte appoints 20-year insider as CEO",
+          "link": "https://www.fooddive.com/news/del-monte-appoints-20-year-insider-as-ceo/886314/",
+          "pubDate": "Mon, 21 Dec 2026 10:00:00 -0500",
+          "description": "Mohammed Abbas, who has held multiple senior roles at the produce company, will take over the top job from Mohammad Abu-Ghazaleh on Jan. 4.",
+          "category": "ma",
+          "score": 64,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle operations strategiques.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle operations strategiques.",
+          "reason_en": "Recent signal found in specialist sources. Hot item. Strategic transactions angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Strategische transactieshoek."
+        },
+        {
           "source": "Food Dive - Deals",
           "feedUrl": "https://www.fooddive.com/feeds/news/",
           "title": "Leftovers: General Mills goes big with Shaq | International Delight gets real",
@@ -2381,21 +2405,6 @@
           "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Strategische transactieshoek."
         },
         {
-          "source": "Food Dive - Deals",
-          "feedUrl": "https://www.fooddive.com/feeds/news/",
-          "title": "Del Monte to cut 3,000 jobs as it consolidates its banana footprint",
-          "link": "https://www.fooddive.com/news/Del-monte-closures-jobs-input-costs-bananas-costa-rica/886015/",
-          "pubDate": "Wed, 16 Dec 2026 09:26:22 -0500",
-          "description": "The fresh produce company is closing 11 farms in Costa Rica, as production expenses far exceed grocery store prices for the fruit.",
-          "category": "ma",
-          "score": 58,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle operations strategiques.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle operations strategiques.",
-          "reason_en": "Recent signal found in specialist sources. Hot item. Strategic transactions angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Strategische transactieshoek."
-        },
-        {
           "source": "AgFunderNews",
           "feedUrl": "https://www.agfundernews.com/feed",
           "title": "MycoTechnology’s sweet protein clears US regulatory hurdle, CEO calls for ‘rational’ approach to UPFs",
@@ -2488,21 +2497,6 @@
         {
           "source": "AgFunderNews",
           "feedUrl": "https://www.agfundernews.com/feed",
-          "title": "Gas fermentation gets an $80m boost as Unibio JV advances Saudi mega-plant",
-          "link": "https://agfundernews.com/gas-fermentation-gets-an-80m-boost-as-unibio-jv-advances-saudi-mega-plant",
-          "pubDate": "Mon, 14 Dec 2026 20:58:00 +0000",
-          "description": "Unibio has developed a patented vertical “U-Loop” bioreactor designed to maximize gas/liquid transfer in a continuous biomass fermentation process. The post Gas fermentation gets an $80m boost as Unibio JV advances Saudi mega-plant appeared first on AgFunderNews .",
-          "category": "ma",
-          "score": 58,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle operations strategiques.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. Actualite chaude. Angle operations strategiques.",
-          "reason_en": "Recent signal found in specialist sources. Hot item. Strategic transactions angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Actueel signaal. Strategische transactieshoek."
-        },
-        {
-          "source": "AgFunderNews",
-          "feedUrl": "https://www.agfundernews.com/feed",
           "title": "Beyond Meat founder Ethan Brown exits CEO role, company cuts 7% of workforce",
           "link": "https://agfundernews.com/beyond-meat-founder-ethan-brown-exits-ceo-role-company-cuts-7-of-workforce",
           "pubDate": "Fri, 18 Dec 2026 16:17:23 +0000",
@@ -2521,7 +2515,7 @@
           "title": "Beyond Meat ousts CEO and cuts 7% of workforce",
           "link": "https://www.fooddive.com/news/beyond-meat-ceo-founder-exit-corporate-layoffs/886358/",
           "pubDate": "Fri, 18 Dec 2026 15:42:00 -0500",
-          "description": "The plant-based company's board said new leadership is needed as financial performance has \"not met expectations.\"",
+          "description": "The plant-based company’s board said new leadership is needed as financial performance has “not met expectations.”",
           "category": "ma",
           "score": 58,
           "matchedKeywords": [],
@@ -2612,23 +2606,6 @@
         {
           "source": "AgFunderNews",
           "feedUrl": "https://www.agfundernews.com/feed",
-          "title": "Thanksgiving price hikes highlight the need for ‘more investment, not invention’ in agrifood",
-          "link": "https://agfundernews.com/thanksgiving-price-hikes-highlight-the-need-for-more-investment-not-invention-in-agrifood",
-          "pubDate": "Wed, 18 Nov 2026 20:46:12 +0000",
-          "description": "Climate change has emerged as a structural driver of rising food prices, according to a new report from the Climate Action Campaign. The post Thanksgiving price hikes highlight the need for ‘more investment, not invention’ in agrifood appeared first on AgFunderNews .",
-          "category": "ma",
-          "score": 50,
-          "matchedKeywords": [
-            "investment"
-          ],
-          "reason": "Signal detecte autour de investment. A suivre dans la duree. Angle operations strategiques.",
-          "reason_fr": "Signal detecte autour de investment. A suivre dans la duree. Angle operations strategiques.",
-          "reason_en": "Signal detected around investment. Worth tracking over time. Strategic transactions angle.",
-          "reason_nl": "Signaal gedetecteerd rond investment. Op te volgen in de tijd. Strategische transactieshoek."
-        },
-        {
-          "source": "AgFunderNews",
-          "feedUrl": "https://www.agfundernews.com/feed",
           "title": "From SPAC to Chapter 11: Benson Hill co-founder Matt Crisp on owning the channel and when agtech isn’t investable",
           "link": "https://agfundernews.com/from-spac-to-chapter-11-benson-hill-co-founder-matt-crisp-on-owning-the-channel-and-when-agtech-isnt-investable",
           "pubDate": "Wed, 09 Dec 2026 15:56:01 +0000",
@@ -2704,21 +2681,6 @@
         {
           "source": "AgFunderNews",
           "feedUrl": "https://www.agfundernews.com/feed",
-          "title": "‘Show me the ROI.’ Inside a century-old ranch’s strategy for vetting new ag technologies",
-          "link": "https://agfundernews.com/show-me-the-roi-inside-a-century-old-ranchs-strategy-for-vetting-new-ag-technologies",
-          "pubDate": "Tue, 08 Dec 2026 11:00:48 +0000",
-          "description": "Being \"forward thinking\" in agtech means knowing when and where to adopt new tools—and when to leave them out of the operation. The post ‘Show me the ROI.’ Inside a century-old ranch’s strategy for vetting new ag technologies appeared first on AgFunderNews .",
-          "category": "ma",
-          "score": 50,
-          "matchedKeywords": [],
-          "reason": "Signal recent repere dans les sources specialisees. A suivre dans la duree. Angle operations strategiques.",
-          "reason_fr": "Signal recent repere dans les sources specialisees. A suivre dans la duree. Angle operations strategiques.",
-          "reason_en": "Recent signal found in specialist sources. Worth tracking over time. Strategic transactions angle.",
-          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Op te volgen in de tijd. Strategische transactieshoek."
-        },
-        {
-          "source": "AgFunderNews",
-          "feedUrl": "https://www.agfundernews.com/feed",
           "title": "Guest article: Is agtech actually helping farmers or just forgetting about them?",
           "link": "https://agfundernews.com/guest-article-is-agtech-actually-helping-farmers-or-just-forgetting-about-them",
           "pubDate": "Thu, 19 Nov 2026 16:06:16 +0000",
@@ -2748,11 +2710,56 @@
           "reason_fr": "Signal recent repere dans les sources specialisees. A suivre dans la duree. Angle operations strategiques.",
           "reason_en": "Recent signal found in specialist sources. Worth tracking over time. Strategic transactions angle.",
           "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Op te volgen in de tijd. Strategische transactieshoek."
+        },
+        {
+          "source": "AgFunderNews",
+          "feedUrl": "https://www.agfundernews.com/feed",
+          "title": "Regulatory hurdles ‘the number one killer’ for Europe’s deeptech food and ag startups",
+          "link": "https://agfundernews.com/regulatory-hurdles-the-number-one-killer-for-europes-deeptech-food-and-ag-startups",
+          "pubDate": "Thu, 10 Dec 2026 17:29:50 +0000",
+          "description": "The EU must evolve its patchwork regulatory climate or risk losing promising agrifoodtech startups to other geographies. The post Regulatory hurdles ‘the number one killer’ for Europe’s deeptech food and ag startups appeared first on AgFunderNews .",
+          "category": "ma",
+          "score": 50,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. A suivre dans la duree. Angle operations strategiques.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. A suivre dans la duree. Angle operations strategiques.",
+          "reason_en": "Recent signal found in specialist sources. Worth tracking over time. Strategic transactions angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Op te volgen in de tijd. Strategische transactieshoek."
+        },
+        {
+          "source": "AgFunderNews",
+          "feedUrl": "https://www.agfundernews.com/feed",
+          "title": "Nosh bags funds to scale biomass fermentation platform: ‘We’re scaling a proven business model, not just a technology’",
+          "link": "https://agfundernews.com/nosh-bags-funds-to-scale-biomass-fermentation-platform-were-scaling-a-proven-business-model-not-just-a-technology",
+          "pubDate": "Thu, 10 Dec 2026 08:00:14 +0000",
+          "description": "The capex needed to repurpose a decommissioned brewery is a third of what would be required for a greenfield fermentation facility, claims Nosh. The post Nosh bags funds to scale biomass fermentation platform: ‘We’re scaling a proven business model, not just a technology’ appeared first on AgFunderNews .",
+          "category": "ma",
+          "score": 50,
+          "matchedKeywords": [],
+          "reason": "Signal recent repere dans les sources specialisees. A suivre dans la duree. Angle operations strategiques.",
+          "reason_fr": "Signal recent repere dans les sources specialisees. A suivre dans la duree. Angle operations strategiques.",
+          "reason_en": "Recent signal found in specialist sources. Worth tracking over time. Strategic transactions angle.",
+          "reason_nl": "Recent signaal gevonden in gespecialiseerde bronnen. Op te volgen in de tijd. Strategische transactieshoek."
         }
       ]
     }
   },
   "digest": [
+    {
+      "category": "aroma",
+      "label_fr": "Aromatique",
+      "label_en": "Flavour regulation",
+      "label_nl": "Aromaregulering",
+      "title": "EFSA: Alternatives to Single-Use Plastic Produce Packaging Can Offer Comparable Food Safety Protection",
+      "source": "Food Safety - Regulatory",
+      "link": "https://www.food-safety.com/articles/12131-efsa-alternatives-to-single-use-plastic-produce-packaging-can-offer-comparable-food-safety-protection",
+      "pubDate": "Mon, 21 Dec 2026 10:41:30 -0500",
+      "score": 85,
+      "reason": "Signal detecte autour de regulation, efsa. Actualite chaude. Angle regulation aromatique.",
+      "reason_fr": "Signal detecte autour de regulation, efsa. Actualite chaude. Angle regulation aromatique.",
+      "reason_en": "Signal detected around regulation, efsa. Hot item. Flavour regulation angle.",
+      "reason_nl": "Signaal gedetecteerd rond regulation, efsa. Actueel signaal. Aromareguleringhoek."
+    },
     {
       "category": "tech",
       "label_fr": "Technologies",
@@ -2818,15 +2825,15 @@
       "label_fr": "Technologies",
       "label_en": "Technology",
       "label_nl": "Technologie",
-      "title": "Saint-Gobain to buy Greif mill in Georgia, avoiding closure",
+      "title": "Containerboard, boxboard prices remained flat in December",
       "source": "Packaging Dive",
-      "link": "https://www.packagingdive.com/news/greif-sell-sweetwater-mill-austell-georgia-saint-gobain-gypsum-paper/877208/",
-      "pubDate": "Mon, 14 Dec 2026 12:20:00 -0500",
-      "score": 78,
-      "reason": "Signal detecte autour de ai, ia. Actualite chaude. Angle technologie.",
-      "reason_fr": "Signal detecte autour de ai, ia. Actualite chaude. Angle technologie.",
-      "reason_en": "Signal detected around ai, ia. Hot item. Technology angle.",
-      "reason_nl": "Signaal gedetecteerd rond ai, ia. Actueel signaal. Technologiehoek."
+      "link": "https://www.packagingdive.com/news/december-2026-fiber-pricing-containerboard-boxboard-fastmarkets/886324/",
+      "pubDate": "Mon, 21 Dec 2026 12:12:00 -0500",
+      "score": 74,
+      "reason": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
+      "reason_fr": "Signal detecte autour de ai. Actualite chaude. Angle technologie.",
+      "reason_en": "Signal detected around ai. Hot item. Technology angle.",
+      "reason_nl": "Signaal gedetecteerd rond ai. Actueel signaal. Technologiehoek."
     },
     {
       "category": "aroma",
@@ -2848,15 +2855,15 @@
       "label_fr": "Aromatique",
       "label_en": "Flavour regulation",
       "label_nl": "Aromaregulering",
-      "title": "FDA, CDC Find 20 Percent of Illnesses in Three Produce-Related Salmonella Outbreaks Happened After Recalls",
+      "title": "New York Enacts Law Standardizing ‘Best By’ Dates on Food; Bans ‘Sell By’",
       "source": "Food Safety - Regulatory",
-      "link": "https://www.food-safety.com/articles/12121-fda-cdc-find-20-percent-of-illnesses-in-three-produce-related-salmonella-outbreaks-happened-after-recalls",
-      "pubDate": "Mon, 21 Dec 2026 05:00:00 -0500",
+      "link": "https://www.food-safety.com/articles/12137-new-york-enacts-law-standardizing-best-by-dates-on-food-bans-sell-by",
+      "pubDate": "Mon, 21 Dec 2026 16:03:08 -0500",
       "score": 74,
-      "reason": "Signal detecte autour de fda. Actualite chaude. Angle regulation aromatique.",
-      "reason_fr": "Signal detecte autour de fda. Actualite chaude. Angle regulation aromatique.",
-      "reason_en": "Signal detected around fda. Hot item. Flavour regulation angle.",
-      "reason_nl": "Signaal gedetecteerd rond fda. Actueel signaal. Aromareguleringhoek."
+      "reason": "Signal detecte autour de ban. Actualite chaude. Angle regulation aromatique.",
+      "reason_fr": "Signal detecte autour de ban. Actualite chaude. Angle regulation aromatique.",
+      "reason_en": "Signal detected around ban. Hot item. Flavour regulation angle.",
+      "reason_nl": "Signaal gedetecteerd rond ban. Actueel signaal. Aromareguleringhoek."
     },
     {
       "category": "tech",
@@ -2902,21 +2909,6 @@
       "reason_fr": "Signal detecte autour de launch. Actualite chaude. Angle tendances sensorielles.",
       "reason_en": "Signal detected around launch. Hot item. Sensory trend angle.",
       "reason_nl": "Signaal gedetecteerd rond launch. Actueel signaal. Sensorische trendhoek."
-    },
-    {
-      "category": "aroma",
-      "label_fr": "Aromatique",
-      "label_en": "Flavour regulation",
-      "label_nl": "Aromaregulering",
-      "title": "EU Sets First Maximum Limits for Mineral Oil Aromatic Hydrocarbons in Food",
-      "source": "Food Safety - Regulatory",
-      "link": "https://www.food-safety.com/articles/12116-eu-sets-first-maximum-limits-for-mineral-oil-aromatic-hydrocarbons-in-food",
-      "pubDate": "Thu, 17 Dec 2026 09:23:00 -0500",
-      "score": 69,
-      "reason": "Signal detecte autour de regulation. Actualite chaude. Angle regulation aromatique.",
-      "reason_fr": "Signal detecte autour de regulation. Actualite chaude. Angle regulation aromatique.",
-      "reason_en": "Signal detected around regulation. Hot item. Flavour regulation angle.",
-      "reason_nl": "Signaal gedetecteerd rond regulation. Actueel signaal. Aromareguleringhoek."
     },
     {
       "category": "ma",
